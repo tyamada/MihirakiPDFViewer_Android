@@ -7,8 +7,32 @@ import sample_public_catalog as catalog
 class PublicSampleCatalogTests(unittest.TestCase):
     def fixture(self,root):
         (root/'docs').mkdir()
-        for name in ['README.md','README_ja.md','SAMPLE_PDF.md','SAMPLE_PDF_ja.md','docs/index.html','docs/support_ja.html']:
-            p=root/name;p.write_text(f'<a href="{catalog.destination(p)}">Samples</a>' if p.suffix=='.html' else f'[Samples]({catalog.destination(p)})')
+        destinations = {
+            'README.md': 'SAMPLE_PDF.md',
+            'README_ja.md': 'SAMPLE_PDF_ja.md',
+            'SAMPLE_PDF.md': catalog.BASE + 'en/',
+            'SAMPLE_PDF_ja.md': catalog.BASE + 'ja/',
+            'docs/index.html': catalog.BASE + 'en/',
+            'docs/support_ja.html': catalog.BASE + 'ja/',
+        }
+        for name, url in destinations.items():
+            page = root / name
+            page.write_text(f'<a href="{url}">Samples</a>' if page.suffix == '.html' else f'[Samples]({url})')
+
+    def test_readme_chain_rejects_wrong_language_or_bypass(self):
+        failures = [
+            ('README.md', 'SAMPLE_PDF_ja.md', 'local sample guide'),
+            ('README_ja.md', catalog.BASE + 'ja/', 'local sample guide'),
+            ('SAMPLE_PDF_ja.md', catalog.BASE + 'en/', 'centralized destination'),
+        ]
+        for name, url, error in failures:
+            with self.subTest(name=name), tempfile.TemporaryDirectory() as d:
+                root = Path(d)
+                self.fixture(root)
+                (root / name).write_text(f'[Samples]({url})')
+                with self.assertRaisesRegex(ValueError, error):
+                    catalog.verify_public_lists(root)
+
     def test_all_entrypoints_are_checked(self):
         with tempfile.TemporaryDirectory() as d:
             r=Path(d);self.fixture(r);self.assertEqual(0,catalog.verify_public_lists(r)['public_pdf_links'])

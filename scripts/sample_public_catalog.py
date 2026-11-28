@@ -16,6 +16,7 @@ def is_manga_url(url):
     return name.startswith('tameshibu') and name.endswith('.pdf')
 
 
+README_GUIDES = {'README.md': 'SAMPLE_PDF.md', 'README_ja.md': 'SAMPLE_PDF_ja.md'}
 BASE = 'https://tyamada.github.io/manga-prompt-kit/samples/'
 ALIASES = {'zh':'zh-Hans', 'zh-CN':'zh-Hans', 'zh_hans':'zh-Hans', 'zh-TW':'zh-Hant',
            'zh-HK':'zh-Hant', 'zh_hant':'zh-Hant', 'zh_hk':'zh-Hant', 'tl':'fil', 'in':'id', 'es_419':'es', 'pt_pt':'pt'}
@@ -23,8 +24,10 @@ LANGUAGES = {'en','ja','ko','zh-Hans','zh-Hant','de','fr','es','pt','vi','fil','
 
 
 def destination(path):
-    if path.name in ('README.md', 'SAMPLE_PDF.md'): return BASE + 'en/'
-    if path.name in ('README_ja.md', 'SAMPLE_PDF_ja.md'): return BASE + 'ja/'
+    if path.name in README_GUIDES:
+        return README_GUIDES[path.name]
+    if path.name == 'SAMPLE_PDF.md': return BASE + 'en/'
+    if path.name == 'SAMPLE_PDF_ja.md': return BASE + 'ja/'
     stem = path.stem
     code = stem.split('_',1)[1] if '_' in stem else 'en'
     code = ALIASES.get(code,code)
@@ -60,7 +63,9 @@ def verify_public_lists(root):
     for path in target_pages(root):
         if not path.is_file(): raise ValueError(f'Missing public page: {path}')
         text=path.read_text(); expected=destination(path)
-        if expected not in page_links(path,text): raise ValueError(f'{path}: missing centralized destination {expected}')
+        if expected not in page_links(path,text):
+            kind = 'local sample guide' if path.name in README_GUIDES else 'centralized destination'
+            raise ValueError(f'{path}: missing {kind} {expected}')
         if '_ms.' in path.name and not re.search(r'bahasa Inggeris|English',text,re.I):
             raise ValueError(f'{path}: identify the English download guide for Malay readers')
         rows.append({'file':path.relative_to(root).as_posix(),'destination':expected})
