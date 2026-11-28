@@ -98,3 +98,11 @@ AABはJarFileで全300内容エントリの署名を検証し、11月10日の公
 - `app/src/androidTest/java/com/github/tyamada/mihirakipdfviewer_android/SamplePdfV2LayoutTest.kt`
 
 検証コマンドは `./gradlew testDebugUnitTest lintDebug assembleDebug assembleDebugAndroidTest bundleRelease lintRelease`。作業開始時の無関係な追跡差分29件とステージ差分の一致を確認した。Gitへのcommit・pushは行っていない。
+
+## 一覧JSONの実行時更新への移行（2026年11月19日、日本時間）
+
+固定配布URLへの切り替え後、サンプル画面の初期化時に一覧JSONを取得する方式を追加した。[一覧JSON](https://raw.githubusercontent.com/tyamada/manga-prompt-kit/main/releases/pdf-manifest.json)と当時の固定リリースのJSONを照合し、schema 1の51件が一致することを確認した。PDFの取得には各項目の固定URLを使い、サイズ・PDFヘッダー・SHA-256を検証する。
+
+正常な一覧を保存し、通信や検証に失敗した場合は前回の正常な一覧、保存がなければ同梱一覧を使う。旧ID・言語キー・保存名を維持し、旧ファイル名のPDFもサイズとSHA-256が一致する場合に再利用する。配布先や一覧の更新で既存PDFの削除・改名は行わない。
+
+Pixel 8aの別アプリIDの検証版で、当時の51件の取得、日本語第3話のダウンロードとハッシュ照合、再起動後の一覧読み込み、通信失敗時の取得済みPDFの再利用、不正なJSONを受け取った際のキャッシュ保持を確認した。通信例外を使った試験に加え、後続の署名付き48候補では機内モードで再起動して取得済みPDFを開けることも確認した。51件は2026年11月19日時点の件数。第4話を追加した後の確認は[第4話の検証記録](EPISODE4_MANIFEST_VERIFICATION_2026-11-28.ja.md)に記載している。
