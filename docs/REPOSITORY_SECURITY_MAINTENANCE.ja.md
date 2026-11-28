@@ -13,3 +13,17 @@
 PDFBoxの推移依存`org.bouncycastle:bcpkix-jdk15to18:1.72`に`TrustAllX509TrustManager`警告が3件あります。アプリのサンプル取得は標準の`HttpsURLConnection`を使用し、独自のTrustManagerやSSLSocketFactoryを設定していません。警告を抑制せず残しています。依存JARに警告が存在する事実と、アプリの通信経路で利用される脆弱性は区別する必要があります。今回、依存の一括更新や全CVEの監査は行っていません。
 
 実機での確認項目: パスワードPDFの表示・終了、プロセス強制終了後の再起動、サンプル再ダウンロード、ログ共有前の内容確認。JVMテストだけで端末上の全動作を保証するものではありません。
+
+## 次期開発用コピーの確認（2026年11月29日、日本時間）
+
+新しい作業コピー `work/viewer-main` の `main`（`0410f0e`）で、JDK 21と既存のAndroid SDKを使い、オフラインでCIと同じDebugタスクを実行した。
+
+| 確認 | Play版 | サイドロード版 |
+|---|---|---|
+| Debug APKビルド | 成功 | 成功 |
+| Debug Lint | エラー0、警告3 | エラー0、警告3 |
+| 単体テスト | 57件成功、失敗・エラー・スキップ0 | 57件成功、失敗・エラー・スキップ0 |
+
+両版で同じ `TrustAllX509TrustManager` 警告が出た。発生元はPDFBoxの推移依存 `org.bouncycastle:bcpkix-jdk15to18:1.72` のEST用クラスで、空の `checkClientTrusted` が2件、空の `checkServerTrusted` が1件だった。サンプルPDFと一覧JSONの取得経路は標準の `HttpsURLConnection` を使い、アプリソースから該当ESTクラスの参照や証明書検証の上書きは見つからなかった。保存済みの2.1.11（54）PlayリリースのR8除去記録では、ESTの `JcaJceUtils` とその匿名クラス2件が除去されていた。
+
+上記に基づき、次の開発を始める前にこの3件への修正は不要と判断した。警告は抑制せず、依存関係やHTTPS取得の実装を変更する際に再評価する。R8の根拠は保存済み54のPlayリリースに限る。今回のDebug検証では端末動作や依存関係全体の脆弱性監査は対象外とした。
