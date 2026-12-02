@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - แอปอ่าน PDF สองหน้าคู่และขวาไปซ้าย</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>แอปอ่าน PDF ทันสมัยที่ออกแบบมาเพื่อการอ่านสองหน้าคู่และขวาไปซ้าย (R2L) บน Android</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+            <option value="index_de.html">Deutsch</option>
+            <option value="index.html">English</option>
+            <option value="index_es.html">Español</option>
+            <option value="index_fil.html">Filipino</option>
+            <option value="index_fr.html">Français</option>
+            <option value="index_id.html">Indonesian</option>
+            <option value="index_it.html">Italiano</option>
+            <option value="index_ne.html">Nepali</option>
+            <option value="index_pt.html">Português</option>
+            <option value="index_th.html" selected>ไทย</option>
+            <option value="index_vi.html">Tiếng Việt</option>
+            <option value="index_zh-CN.html">简体中文</option>
+            <option value="index_zh-TW.html">繁體中文</option>
+            <option value="index_ja.html">日本語</option>
+            <option value="index_ko.html">한국어</option>
+        </select>
+        <a href="support_th.html">ความช่วยเหลือ</a>
+        <a href="privacy_th.html">นโยบายความเป็นส่วนตัว</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ ฟีเจอร์หลัก</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 แสดงสองหน้าคู่ได้ลื่นไหล</h3>
+                <p>ดูสองหน้าเคียงข้างกัน เหมาะสำหรับเลย์เอาต์มังงะและหนังสือภาพ</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 รองรับขวาไปซ้าย (R2L) เต็มรูปแบบ</h3>
+                <p>รองรับลำดับการอ่านจากขวาไปซ้ายอย่างสมบูรณ์ รวมถึงแถบเลื่อนและการปัดที่สอดคล้องกัน</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 ตรวจจับอัตโนมัติ</h3>
+                <p>ตรวจจับเลย์เอาต์หน้าและทิศทางการอ่านจากเมตาดาตาของ PDF โดยอัตโนมัติ</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 ค้นหาแม่นยำ</h3>
+                <p>ค้นหาข้อความได้รวดเร็วพร้อมไฮไลต์ตำแหน่งที่พบชัดเจน (พื้นเหลืองและขอบแดง)</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 ภาพหน้าจอ</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 PDF ตัวอย่าง</h2>
+        <p>ทดลองใช้งานแอปด้วยไฟล์ PDF ตัวอย่างด้านล่าง:</p>
+        <p>มีไฟล์ PDF ตัวอย่าง 51 ไฟล์ใน 14 ภาษา (17 รูปแบบภาษา/ภูมิภาค) รูปแบบละ 3 ตอน สามารถเลือกดูและดาวน์โหลดได้จากหน้าแคตตาล็อกตัวอย่าง</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">เปิดหน้าดาวน์โหลด PDF ตัวอย่าง</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ ความเป็นส่วนตัวมาก่อน</h2>
+        <p>MihirakiPDFViewer ออกแบบโดยให้ความสำคัญกับความเป็นส่วนตัวเป็นหลัก</p>
+        <ul>
+            <li>การประมวลผล PDF ทั้งหมดทำภายในอุปกรณ์ของคุณ</li>
+            <li>เอกสารของคุณจะไม่ถูกอัปโหลดไปยังเซิร์ฟเวอร์ภายนอก</li>
+            <li>ไม่ขอสิทธิ์การเข้าถึงที่ไม่จำเป็น</li>
+        </ul>
+        <p><small id="network-features">การประมวลผล PDF ทำบนอุปกรณ์ของคุณ การดาวน์โหลดไฟล์ตัวอย่าง บริการคลาวด์ การตรวจสอบอัปเดต และการซื้อเพื่อสนับสนุนตามความสมัครใจจะใช้การเชื่อมต่อเครือข่าย</small></p>
+    </section>
+
+    <section>
+        <h2>💰 ราคา</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>ฟรีและไม่มีโฆษณา</strong></p>
+            <p>แอปนี้ใช้งานได้ฟรีทั้งหมด ฟีเจอร์หลัก เช่น การอ่าน PDF สองหน้าคู่ และการค้นหา สามารถใช้งานได้โดยไม่มีข้อจำกัดไม่ว่าจะซื้อหรือไม่ก็ตาม</p>
+            <p><small>*มีการซื้อทิปภายในแอปตามความสมัครใจเพื่อสนับสนุนผู้พัฒนา ผู้สนับสนุนจะได้รับเหรียญที่ระลึกในหน้าจอการตั้งค่า</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">ดาวน์โหลดบน Google Play</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.10-sideload-test.1" target="_blank" rel="noopener noreferrer">APK ทดลองสำหรับ Sideload (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>ไฟล์ PDF ตัวอย่างเริ่มต้นจะแสดงตอนล่าสุดก่อน คุณสามารถสลับเป็นเริ่มจากตอนที่ 1 ได้ ลำดับจะถูกบันทึกไว้และใช้ร่วมกับการกรองภาษาด้วย</p></section>
+    <section class="section" id="video-guides">
+        <h2>วิดีโอแนะนำ</h2>
+        <p>วิดีโอเป็นภาษาอังกฤษและจะเปิดบน YouTube</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">แนะนำแอป</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">คู่มือใช้งานฉบับย่อ</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">เพลย์ลิสต์บทแนะนำ (5 วิดีโอ)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
