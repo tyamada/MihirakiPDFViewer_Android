@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - Czytnik PDF z widokiem dwustronicowym i R2L</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Nowoczesny czytnik PDF zoptymalizowany pod kątem widoku dwustronicowego i czytania od prawej do lewej (R2L) na Androida</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+            <option value="index_de.html">Deutsch</option>
+            <option value="index.html">English</option>
+            <option value="index_es.html">Español</option>
+            <option value="index_fil.html">Filipino</option>
+            <option value="index_fr.html">Français</option>
+            <option value="index_id.html">Indonesian</option>
+            <option value="index_it.html">Italiano</option>
+            <option value="index_ne.html">Nepali</option>
+            <option value="index_pl.html" selected>Polski</option>
+            <option value="index_pt.html">Português</option>
+            <option value="index_th.html">ไทย</option>
+            <option value="index_vi.html">Tiếng Việt</option>
+            <option value="index_zh-CN.html">简体中文</option>
+            <option value="index_zh-TW.html">繁體中文</option>
+            <option value="index_ja.html">日本語</option>
+            <option value="index_ko.html">한국어</option>
+        </select>
+        <a href="support_pl.html">Pomoc</a>
+        <a href="privacy_pl.html">Polityka prywatności</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ Najważniejsze funkcje</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 Płynny widok dwustronicowy</h3>
+                <p>Wyświetlaj dwie strony obok siebie. Idealne do mangi i albumów.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 Natywne wsparcie R2L</h3>
+                <p>Pełna obsługa czytania od prawej do lewej, w tym odwrócony suwak i intuicyjne gesty.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 Automatyczne wykrywanie</h3>
+                <p>Automatycznie wykrywa układ stron i kierunek czytania z metadanych pliku PDF.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Precyzyjne wyszukiwanie</h3>
+                <p>Szybkie wyszukiwanie tekstu z wyraźnym podświetleniem trafień (żółte tło i czerwona ramka).</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 Zrzuty ekranu</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 Przykładowe pliki PDF</h2>
+        <p>Wypróbuj aplikację z przykładowymi plikami PDF:</p>
+        <p>Dostępnych jest 51 plików PDF w 14 językach (17 wariantach językowych/regionalnych), po 3 odcinki w każdym wariancie.</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">Otwórz katalog przykładowych plików PDF</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ Prywatność przede wszystkim</h2>
+        <p>MihirakiPDFViewer został zaprojektowany z myślą o ochronie prywatności.</p>
+        <ul>
+            <li>Całe przetwarzanie PDF odbywa się lokalnie na Twoim urządzeniu.</li>
+            <li>Twoje dokumenty nigdy nie są przesyłane na zewnętrzne serwery.</li>
+            <li>Nie wymaga zbędnych uprawnień do pamięci ani sieci.</li>
+        </ul>
+        <p><small id="network-features">Pliki PDF są przetwarzane lokalnie na urządzeniu. Pobieranie próbek, usługi w chmurze, sprawdzanie aktualizacji oraz opcjonalne zakupy wsparcia korzystają z połączenia sieciowego.</small></p>
+    </section>
+
+    <section>
+        <h2>💰 Cena</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>Bezpłatna i bez reklam</strong></p>
+            <p>Aplikacja jest całkowicie darmowa. Wszystkie główne funkcje, takie jak czytanie PDF, widok dwustronicowy i wyszukiwanie, działają bez ograniczeń niezależnie od zakupów.</p>
+            <p><small>*Dostępne są dobrowolne jednorazowe napiwki wspierające twórcę. Wspierający otrzymują pamiątkową odznakę na ekranie Ustawień.</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Pobierz z Google Play</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.10-sideload-test.1" target="_blank" rel="noopener noreferrer">Testowy plik APK do instalacji bezpośredniej (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>Przykładowe pliki PDF wyświetlają się domyślnie od najnowszego odcinka. Możesz przełączyć kolejność na od odcinka 1. Ustawienie jest zapisywane i obowiązuje również przy filtrowaniu według języka.</p></section>
+    <section class="section" id="video-guides">
+        <h2>Poradniki wideo</h2>
+        <p>Filmy są w języku angielskim i otwierają się w serwisie YouTube.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">Wprowadzenie</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">Pełny szybki przewodnik</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">Playlista poradników (5 filmów)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
