@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - दो-पेज और R2L PDF रीडर</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Android पर दो-पेज दृश्य और दाएँ से बाएँ (R2L) पढ़ने के लिए अनुकूलित आधुनिक PDF रीडर</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+            <option value="index_de.html">Deutsch</option>
+            <option value="index.html">English</option>
+            <option value="index_es.html">Español</option>
+            <option value="index_fil.html">Filipino</option>
+            <option value="index_fr.html">Français</option>
+            <option value="index_hi.html" selected>हिन्दी</option>
+            <option value="index_id.html">Indonesian</option>
+            <option value="index_it.html">Italiano</option>
+            <option value="index_ne.html">Nepali</option>
+            <option value="index_pl.html">Polski</option>
+            <option value="index_pt.html">Português</option>
+            <option value="index_th.html">ไทย</option>
+            <option value="index_vi.html">Tiếng Việt</option>
+            <option value="index_zh-CN.html">简体中文</option>
+            <option value="index_zh-TW.html">繁體中文</option>
+            <option value="index_ja.html">日本語</option>
+            <option value="index_ko.html">한국어</option>
+        </select>
+        <a href="support_hi.html">सहायता</a>
+        <a href="privacy_hi.html">गोपनीयता नीति</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ मुख्य विशेषताएँ</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 सुगम दो-पेज दृश्य</h3>
+                <p>दो पेजों को अगल-बगल देखें — मंगा और चित्रित पुस्तकों के लिए उपयुक्त।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 नेटिव R2L समर्थन</h3>
+                <p>दाएँ से बाएँ पढ़ने के क्रम, उल्टे स्लाइडर और स्वाइप जेस्चर का पूर्ण समर्थन।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 ऑटो-डिटेक्शन</h3>
+                <p>PDF मेटाडेटा से पेज लेआउट और पढ़ने की दिशा स्वतः पहचानता है।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 सटीक खोज</h3>
+                <p>पीले बैकग्राउंड और लाल बॉर्डर के साथ तेज़ और स्पष्ट टेक्स्ट खोज।</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 स्क्रीनशॉट</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 सैंपल PDF</h2>
+        <p>निम्नलिखित सैंपल PDF के साथ ऐप आज़माएं:</p>
+        <p>14 भाषाओं (17 क्षेत्रीय संस्करणों) में 3-3 एपिसोड सहित कुल 51 सैंपल PDF उपलब्ध हैं।</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">सैंपल PDF डाउनलोड पेज खोलें</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ गोपनीयता सर्वोपरि</h2>
+        <p>MihirakiPDFViewer को गोपनीयता को ध्यान में रखकर बनाया गया है।</p>
+        <ul>
+            <li>सभी PDF प्रोसेसिंग आपके डिवाइस पर स्थानीय रूप से होती है।</li>
+            <li>आपके दस्तावेज़ कभी भी बाहरी सर्वर पर अपलोड नहीं किए जाते।</li>
+            <li>अनावश्यक अनुमतियों की आवश्यकता नहीं है।</li>
+        </ul>
+        <p><small id="network-features">PDF आपके डिवाइस पर प्रोसेस होती है। सैंपल डाउनलोड, क्लाउड सेवाएँ, अपडेट जांच और वैकल्पिक समर्थन खरीदारी नेटवर्क कनेक्शन का उपयोग करती हैं।</small></p>
+    </section>
+
+    <section>
+        <h2>💰 मूल्य</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>निःशुल्क और विज्ञापन-मुक्त</strong></p>
+            <p>यह ऐप पूरी तरह निःशुल्क है। PDF देखना, दो-पेज दृश्य और खोज जैसी सभी मुख्य सुविधाएँ बिना किसी प्रतिबंध के उपलब्ध हैं।</p>
+            <p><small>*डेवलपर के समर्थन हेतु वैकल्पिक इन-ऐप टिप उपलब्ध हैं। समर्थकों को सेटिंग्स स्क्रीन में स्मारक बैज दिखाई देता है।</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Google Play पर प्राप्त करें</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.10-sideload-test.1" target="_blank" rel="noopener noreferrer">परीक्षण साइडलोड APK (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>सैंपल PDF नवीनतम एपिसोड से शुरू होती हैं। आप एपिसोड 1 से शुरू करने के लिए स्विच कर सकते हैं। क्रम सहेजा जाता है और भाषा फ़िल्टर पर भी लागू होता है।</p></section>
+    <section class="section" id="video-guides">
+        <h2>वीडियो गाइड</h2>
+        <p>वीडियो अंग्रेज़ी में हैं और YouTube पर खुलते हैं।</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">परिचय</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">संपूर्ण त्वरित गाइड</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">ट्यूटोरियल प्लेलिस्ट (5 वीडियो)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
