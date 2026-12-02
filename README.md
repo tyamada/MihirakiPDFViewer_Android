@@ -158,6 +158,14 @@ This project was developed with the assistance of AI:
 
 ## 📜 Version History
 
+- **v2.1.13 (Code 56) — published December 3, 2026**
+  - Added Polish (`pl` / `pl-PL`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **16 app UI languages** and **48 localized GitHub Pages**).
+  - Expanded Google Play distribution to **53 countries/regions** by adding Argentina and Peru (with `es-419` store listing). Managed publishing remains on; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
+- **v2.1.12 (Code 55) — published December 3, 2026**
+  - Added Thai (`th`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots, plus Latin American Spanish (`es-419`) store listing.
+  - Expanded Google Play distribution from 48 to **51 countries/regions** by adding Brazil, Chile, and Colombia.
+
 - **v2.1.11 (Code 54) — published November 28, 2026 at 17:03 JST**
   - The Japanese Google Play listing showed version 2.1.11, the November 28 update date, the English Koyomi badge title clipping fix in What's new, and the install option. [Google Play (Japan)](https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android&hl=ja&gl=JP)
   - Managed publishing remains on. Install verification with local accounts remains on hold. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md) · [X announcement by @tyamada22](https://x.com/tyamada22/status/2126588099912511610)

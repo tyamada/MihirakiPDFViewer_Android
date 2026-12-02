@@ -158,6 +158,14 @@ Bronze・Silver・Goldの任意の応援購入で開発を支援でき、記念�
 
 ## 📜 バージョン履歴
 
+- **v2.1.13（コード56）— 2026年12月3日 公開完了**
+  - ポーランド語（`pl` / `pl-PL`）のアプリUI・GitHub Pages・Google Play ストア掲載文およびスクリーンショットを追加（計 **16 アプリUI言語**・**48 公開ページ**）。
+  - アルゼンチン・ペルーを追加し、Google Play 配信対象を **53か国・地域** へ拡大（`es-419` 掲載対応・管理対象の公開オン維持・現地アカウント実インストール確認は公開条件外）。[公開記録](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
+- **v2.1.12（コード55）— 2026年12月3日 公開完了**
+  - タイ語（`th`）のアプリUI・GitHub Pages・Google Play ストア掲載文およびスクリーンショット、ならびにラテンアメリカ・スペイン語（`es-419`）ストア掲載文を追加。
+  - ブラジル・チリ・コロンビアを追加し、Google Play 配信対象を 48 → **51か国・地域** へ拡大。
+
 - **v2.1.11（コード54）— 2026年11月28日17:03（日本時間）に製品版を公開**
   - 日本向けGoogle Playでバージョン2.1.11、更新日11月28日、英語のこよみバッジ名の表示切れ修正を伝える更新情報、インストール導線を確認しました。[Google Play（日本）](https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android&hl=ja&gl=JP)
   - 管理対象の公開はオン。現地アカウントによる実インストール確認は保留です。[公開記録](docs/RELEASE_PREPARATION_PLAN.ja.md) · [Xの公開案内（@tyamada22）](https://x.com/tyamada22/status/2126588099912511610)
