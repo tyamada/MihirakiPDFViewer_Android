@@ -158,6 +158,10 @@ This project was developed with the assistance of AI:
 
 ## 📜 Version History
 
+- **v2.1.15 (Code 58) — published December 3, 2026**
+  - Added Dutch (`nl` / `nl-NL`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **18 app UI languages**, **19 Google Play store listing languages**, and **54 localized GitHub Pages**).
+  - Expanded Google Play distribution to **59 countries/regions** by adding South Africa (`en-US`), Panama (`es-419`), and the Dominican Republic (`es-419`). Managed publishing remains on; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
 - **v2.1.14 (Code 57) — published December 3, 2026**
   - Added Hindi (`hi` / `hi-IN`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **17 app UI languages**, **18 Google Play store listing languages**, and **51 localized GitHub Pages**).
   - Expanded Google Play distribution to **56 countries/regions** by adding Ecuador, Uruguay, and Costa Rica (with `es-419` store listing). Managed publishing remains on; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
