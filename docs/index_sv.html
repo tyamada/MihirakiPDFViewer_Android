@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - Tvåsidig PDF-läsare &amp; R2L</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>En modern PDF-läsare optimerad för tvåsidiga uppslag och läsning från höger till vänster (R2L) på Android</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+            <option value="index_de.html">Deutsch</option>
+            <option value="index.html">English</option>
+            <option value="index_es.html">Español</option>
+            <option value="index_fil.html">Filipino</option>
+            <option value="index_fr.html">Français</option>
+            <option value="index_hi.html">हिन्दी</option>
+            <option value="index_id.html">Indonesian</option>
+            <option value="index_it.html">Italiano</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_nl.html">Nederlands</option>
+            <option value="index_ne.html">Nepali</option>
+            <option value="index_pl.html">Polski</option>
+            <option value="index_pt.html">Português</option>
+            <option value="index_sv.html" selected>Svenska</option>
+            <option value="index_th.html">ไทย</option>
+            <option value="index_vi.html">Tiếng Việt</option>
+            <option value="index_zh-CN.html">简体中文</option>
+            <option value="index_zh-TW.html">繁體中文</option>
+            <option value="index_ja.html">日本語</option>
+            <option value="index_ko.html">한국어</option>
+        </select>
+        <a href="support_sv.html">Hjälp</a>
+        <a href="privacy_sv.html">Integritetspolicy</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ Huvudfunktioner</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 Smidig tvåsidig vy</h3>
+                <p>Visa två sidor sida vid sida — perfekt för manga och rikt illustrerade böcker.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 Inbyggt R2L-stöd</h3>
+                <p>Fullt stöd för höger-till-vänster-läsning, inklusive omvänt sidreglage och svepgester.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 Automatisk identifiering</h3>
+                <p>Identifierar automatiskt sidlayout och läsriktning från PDF-metadata.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Exakt sökning</h3>
+                <p>Snabb textsökning med tydliga markeringar (gul bakgrund och röd ram).</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 Skärmdumpar</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 Exempel-PDF:er</h2>
+        <p>Testa appen med följande exempel-PDF-filer:</p>
+        <p>51 exempel-PDF-filer på 14 språk (17 regionala varianter), 3 avsnitt vardera.</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">Öppna nedladdningssidan för exempel-PDF:er</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ Integritet i fokus</h2>
+        <p>MihirakiPDFViewer är utformad med din integritet i centrum.</p>
+        <ul>
+            <li>All PDF-behandling sker lokalt på din enhet.</li>
+            <li>Dina dokument laddas aldrig upp till externa servrar.</li>
+            <li>Inga onödiga lagrings- eller nätverksbehörigheter begärs.</li>
+        </ul>
+        <p><small id="network-features">PDF-filer behandlas på din enhet. Nedladdning av exempel, molntjänster, uppdateringskontroller och valfria stödköp använder nätverksanslutning.</small></p>
+    </section>
+
+    <section>
+        <h2>💰 Pris</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>Gratis och reklamfri</strong></p>
+            <p>Appen är helt kostnadsfri. Alla kärnfunktioner som PDF-läsning, tvåsidig vy och sökning är tillgängliga utan begränsningar.</p>
+            <p><small>*Valfria engångsköp i appen finns tillgängliga för att stödja utvecklaren. Stödjare får ett jubileumsmärke på inställningsskärmen.</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Hämta på Google Play</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.10-sideload-test.1" target="_blank" rel="noopener noreferrer">Test-APK för sideload (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>Exempel-PDF:er börjar med det senaste avsnittet. Du kan växla till att börja från avsnitt 1. Ordningen sparas och gäller även när du filtrerar efter språk.</p></section>
+    <section class="section" id="video-guides">
+        <h2>Videoguider</h2>
+        <p>Videorna är på engelska och öppnas på YouTube.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">Introduktion</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">Komplett snabbguide</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">Spellista med guider (5 videor)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
