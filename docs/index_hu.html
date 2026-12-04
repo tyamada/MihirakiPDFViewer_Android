@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - Kétoldalas PDF-olvasó &amp; R2L</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Modern, kétoldalas nézetre és jobbról balra (R2L) olvasásra optimalizált PDF-olvasó Androidra</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+            <option value="index_cs.html">Čeština</option>
+            <option value="index_de.html">Deutsch</option>
+            <option value="index.html">English</option>
+            <option value="index_es.html">Español</option>
+            <option value="index_fil.html">Filipino</option>
+            <option value="index_fr.html">Français</option>
+            <option value="index_hi.html">हिन्दी</option>
+            <option value="index_hu.html" selected>Magyar</option>
+            <option value="index_id.html">Indonesian</option>
+            <option value="index_it.html">Italiano</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_nl.html">Nederlands</option>
+            <option value="index_ne.html">Nepali</option>
+            <option value="index_pl.html">Polski</option>
+            <option value="index_pt.html">Português</option>
+            <option value="index_sv.html">Svenska</option>
+            <option value="index_th.html">ไทย</option>
+            <option value="index_vi.html">Tiếng Việt</option>
+            <option value="index_zh-CN.html">简体中文</option>
+            <option value="index_zh-TW.html">繁體中文</option>
+            <option value="index_ja.html">日本語</option>
+            <option value="index_ko.html">한국어</option>
+        </select>
+        <a href="support_hu.html">Súgó</a>
+        <a href="privacy_hu.html">Adatvédelem</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ Fő funkciók</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 Zökkenőmentes kétoldalas nézet</h3>
+                <p>Tekintsen meg két oldalt egymás mellett — ideális mangákhoz és illusztrált könyvekhez.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 Natív R2L-támogatás</h3>
+                <p>Teljes körű támogatás jobbról balra olvasáshoz, beleértve a fordított csúszkát és csúsztatási gesztusokat.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 Automatikus felismerés</h3>
+                <p>Automatikusan felismeri az oldalelrendezést és az olvasási irányt a PDF metaadataiból.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Pontos keresés</h3>
+                <p>Gyors szövegkeresés jól látható kiemeléssel (sárga háttér és piros keret).</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 Képernyőképek</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 Minta PDF-ek</h2>
+        <p>Próbálja ki az alkalmazást az alábbi minta PDF-fájlokkal:</p>
+        <p>51 minta PDF-fájl 14 nyelven (17 regionális változat), egyenként 3 epizóddal.</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">Minta PDF-ek letöltési oldalának megnyitása</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ Adatvédelem első helyen</h2>
+        <p>A MihirakiPDFViewer az Ön magánéletének védelmére készült.</p>
+        <ul>
+            <li>Minden PDF-feldolgozás helyben, az Ön eszközén történik.</li>
+            <li>Dokumentumai soha nem kerülnek feltöltésre külső szerverekre.</li>
+            <li>Nem kérünk felesleges tárhely- vagy hálózati engedélyeket.</li>
+        </ul>
+        <p><small id="network-features">A PDF-fájlok feldolgozása az Ön eszközén történik. A minták letöltése, a felhőszolgáltatások, a frissítésellenőrzések és az opcionális támogatói vásárlások hálózati kapcsolatot használnak.</small></p>
+    </section>
+
+    <section>
+        <h2>💰 Ár</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>Ingyenes és reklámmentes</strong></p>
+            <p>Az alkalmazás teljesen ingyenes. Minden alapfunkció — PDF-olvasás, kétoldalas nézet és keresés — korlátozás nélkül elérhető.</p>
+            <p><small>*Opcionális egyszeri alkalmazáson belüli támogatás érhető el a fejlesztő támogatására. A támogatók emlékjelvényt kapnak a Beállítások képernyőn.</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Letöltés a Google Playről</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.10-sideload-test.1" target="_blank" rel="noopener noreferrer">Sideload próba APK (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>A minta PDF-ek a legújabb epizóddal kezdődnek. Átválthat az 1. epizóddal kezdődő sorrendre. A sorrend mentésre kerül, és nyelvi szűréskor is érvényesül.</p></section>
+    <section class="section" id="video-guides">
+        <h2>Videós útmutatók</h2>
+        <p>A videók angol nyelvűek, és a YouTube-on nyílnak meg.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">Bemutatkozás</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">Teljes gyorsútmutató</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">Útmutató lejátszási lista (5 videó)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
