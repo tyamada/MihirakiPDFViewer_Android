@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - Dvoustránková PDF čtečka &amp; R2L</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Moderní čtečka PDF optimalizovaná pro dvoustránkové zobrazení a čtení zprava doleva (R2L) pro Android</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+            <option value="index_cs.html" selected>Čeština</option>
+            <option value="index_de.html">Deutsch</option>
+            <option value="index.html">English</option>
+            <option value="index_es.html">Español</option>
+            <option value="index_fil.html">Filipino</option>
+            <option value="index_fr.html">Français</option>
+            <option value="index_hi.html">हिन्दी</option>
+            <option value="index_id.html">Indonesian</option>
+            <option value="index_it.html">Italiano</option>
+            <option value="index_ms.html">Bahasa Melayu</option>
+            <option value="index_nl.html">Nederlands</option>
+            <option value="index_ne.html">Nepali</option>
+            <option value="index_pl.html">Polski</option>
+            <option value="index_pt.html">Português</option>
+            <option value="index_sv.html">Svenska</option>
+            <option value="index_th.html">ไทย</option>
+            <option value="index_vi.html">Tiếng Việt</option>
+            <option value="index_zh-CN.html">简体中文</option>
+            <option value="index_zh-TW.html">繁體中文</option>
+            <option value="index_ja.html">日本語</option>
+            <option value="index_ko.html">한국어</option>
+        </select>
+        <a href="support_cs.html">Nápověda</a>
+        <a href="privacy_cs.html">Ochrana soukromí</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ Hlavní funkce</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 Plynulé dvoustránkové zobrazení</h3>
+                <p>Zobrazte dvě stránky vedle sebe — ideální pro mangu a bohatě ilustrované knihy.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 Nativní podpora R2L</h3>
+                <p>Plná podpora čtení zprava doleva, včetně obráceného posuvníku a gest přejetí.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 Automatická detekce</h3>
+                <p>Automaticky rozpozná rozvržení stránek a směr čtení z metadat PDF.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Přesné hledání</h3>
+                <p>Rychlé vyhledávání textu s výrazným zvýrazněním (žluté pozadí a červený rámeček).</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 Snímky obrazovky</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 Ukázková PDF</h2>
+        <p>Vyzkoušejte aplikaci s následujícími ukázkovými soubory PDF:</p>
+        <p>51 ukázkových souborů PDF ve 14 jazycích (17 regionálních variant), každý po 3 epizodách.</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">Otevřít stránku pro stažení ukázkových PDF</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ Soukromí na prvním místě</h2>
+        <p>MihirakiPDFViewer je navržen s důrazem na vaše soukromí.</p>
+        <ul>
+            <li>Veškeré zpracování PDF probíhá lokálně na vašem zařízení.</li>
+            <li>Vaše dokumenty nejsou nikdy nahrávány na externí servery.</li>
+            <li>Nejsou vyžadována žádná zbytečná oprávnění k úložišti ani síti.</li>
+        </ul>
+        <p><small id="network-features">Soubory PDF se zpracovávají na vašem zařízení. Stahování ukázek, cloudové služby, kontrola aktualizací a volitelné nákupy na podporu využívají síťové připojení.</small></p>
+    </section>
+
+    <section>
+        <h2>💰 Cena</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>Zdarma a bez reklam</strong></p>
+            <p>Aplikace je zcela zdarma. Všechny základní funkce, jako je čtení PDF, dvoustránkové zobrazení a vyhledávání, jsou dostupné bez omezení.</p>
+            <p><small>*Volitelné jednorázové příspěvky v aplikaci slouží k podpoře vývojáře. Podporovatelé obdrží pamětní odznak na obrazovce Nastavení.</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Získat na Google Play</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.10-sideload-test.1" target="_blank" rel="noopener noreferrer">Testovací APK pro sideload (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>Ukázková PDF začínají nejnovější epizodou. Můžete přepnout na řazení od 1. epizody. Pořadí se uloží a platí i při filtrování podle jazyka.</p></section>
+    <section class="section" id="video-guides">
+        <h2>Video návody</h2>
+        <p>Videa jsou v angličtině a otevírají se na YouTube.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">Úvod</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">Kompletní rychlý průvodce</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">Playlist návodů (5 videí)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
