@@ -25,3 +25,8 @@ Google Play 製品版（またはサイドロード版）でアプリの新バ�
    - `scripts/sample_public_catalog.py` の対象言語マップ（専用サンプル未整備言語は `BASE + 'en/'` へ誘導）へ新規言語コードを追加する。
    - `docs/support_<lang>.html` にサンプル PDF ダウンロードページ（`https://tyamada.github.io/manga-prompt-kit/samples/en/` 等）へのリンク（`<p class="sample-download-link">...</p>`）を含める。
    - `python3 scripts/verify_sample_release_assets.py` および `python3 -m unittest discover -s scripts -p 'test_sample*.py'` を実行し、エラー 0 件を確認する。
+
+## Play Console の公開方式ルール（管理対象の公開: オフ）
+
+- 以降の Google Play リリース（製品版 AAB・配信国/地域追加・ストア掲載情報更新）は、**「管理対象の公開: オフ」（Google の審査通過しだい自動公開）** の状態で登録・審査提出すること。
+- 自動公開が確認でき次第、上記の「アプリ公開後の必須更新ルール（README・GitHub Pages）」に従い、国指定ストア表示確認・`README.md` / `README_ja.md` / `docs/RELEASE_PREPARATION_PLAN.ja.md` の更新および `origin/main` 反映を実施すること。
