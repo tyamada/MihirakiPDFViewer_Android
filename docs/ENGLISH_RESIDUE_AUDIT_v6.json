@@ -852,6 +852,76 @@
       "old": "ContentResolver (SAF)",
       "reason": "Conventional UI confirmation / technical identifier",
       "resource_folder": "values-el"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "ok",
+      "source": "OK",
+      "old": "OK",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-da"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "version",
+      "source": "Version",
+      "old": "Version",
+      "reason": "Identical conventional word in Danish",
+      "resource_folder": "values-da"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "sample_pdf_download",
+      "source": "Download",
+      "old": "Download",
+      "reason": "Established Danish UI loanword",
+      "resource_folder": "values-da"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Technical API identifier",
+      "resource_folder": "values-da"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Technical API / product name",
+      "resource_folder": "values-da"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-da"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-da/strings.xml",
+      "locale": "da",
+      "key": "status_label",
+      "source": "Status",
+      "old": "Status",
+      "reason": "Identical conventional word in Danish",
+      "resource_folder": "values-da"
     }
   ],
   "reviewed_technical_loanword_sentences": [
