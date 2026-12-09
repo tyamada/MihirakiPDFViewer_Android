@@ -31,7 +31,7 @@ def destination(path):
     stem = path.stem
     code = stem.split('_',1)[1] if '_' in stem else 'en'
     code = ALIASES.get(code,code)
-    if code in {'ms', 'th', 'pl', 'hi', 'nl', 'sv', 'cs', 'hu', 'ro', 'el', 'da', 'nb', 'fi', 'tr', 'uk', 'sk', 'hr', 'bg'}: return BASE + 'en/'
+    if code in {'ms', 'th', 'pl', 'hi', 'nl', 'sv', 'cs', 'hu', 'ro', 'el', 'da', 'nb', 'fi', 'tr', 'uk', 'sk', 'hr', 'bg', 'sl'}: return BASE + 'en/'
     if code not in LANGUAGES: raise ValueError(f'Unknown public page language: {path}')
     anchor = ('#zh_hk' if ('zh_hk' in stem or 'zh-HK' in stem) else '#zh_tw') if code == 'zh-Hant' else ('#es_419' if 'es_419' in stem else '#es') if code == 'es' else ('#pt_pt' if 'pt_pt' in stem else '#pt') if code == 'pt' else ''
     return BASE + code + '/' + anchor

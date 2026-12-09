@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Shranjen zapis dnevnika: %d</item>
+    <item quantity="two">Shranjena zapisa dnevnika: %d</item>
+    <item quantity="few">Shranjeni zapisi dnevnika: %d</item>
+    <item quantity="other">Shranjenih zapisov dnevnika: %d</item>
+  </plurals>
+</resources>
