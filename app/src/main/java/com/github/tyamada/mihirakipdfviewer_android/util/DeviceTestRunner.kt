@@ -86,7 +86,8 @@ object DeviceTestRunner {
                 BillingClient.newBuilder(context)
                     .setListener { _, _ -> }
                     .enablePendingPurchases(PendingPurchasesParams.newBuilder().enableOneTimeProducts().build())
-                    .build() != null
+                    .build()
+                true
             }.getOrDefault(false)
         }
 

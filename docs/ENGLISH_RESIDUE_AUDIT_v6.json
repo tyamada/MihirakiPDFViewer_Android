@@ -1122,6 +1122,46 @@
       "old": "ContentResolver (SAF)",
       "reason": "Conventional UI confirmation / technical identifier",
       "resource_folder": "values-sk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-hr/strings.xml",
+      "locale": "hr",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Technical API identifier",
+      "resource_folder": "values-hr"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-hr/strings.xml",
+      "locale": "hr",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Technical API / product name",
+      "resource_folder": "values-hr"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-hr/strings.xml",
+      "locale": "hr",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-hr"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-hr/strings.xml",
+      "locale": "hr",
+      "key": "status_label",
+      "source": "Status",
+      "old": "Status",
+      "reason": "Identical conventional word in the target language",
+      "resource_folder": "values-hr"
     }
   ],
   "reviewed_technical_loanword_sentences": [
