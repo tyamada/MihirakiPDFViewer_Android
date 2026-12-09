@@ -1082,6 +1082,46 @@
       "old": "ContentResolver (SAF)",
       "reason": "Conventional UI confirmation / technical identifier",
       "resource_folder": "values-uk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-sk/strings.xml",
+      "locale": "sk",
+      "key": "ok",
+      "source": "OK",
+      "old": "OK",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-sk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-sk/strings.xml",
+      "locale": "sk",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Technical API identifier",
+      "resource_folder": "values-sk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-sk/strings.xml",
+      "locale": "sk",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Technical API / product name",
+      "resource_folder": "values-sk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-sk/strings.xml",
+      "locale": "sk",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-sk"
     }
   ],
   "reviewed_technical_loanword_sentences": [

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Uložený záznam denníka: %d</item>
+    <item quantity="few">Uložené záznamy denníka: %d</item>
+    <item quantity="many">Uložených záznamov denníka: %d</item>
+    <item quantity="other">Uložených záznamov denníka: %d</item>
+  </plurals>
+</resources>
