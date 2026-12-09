@@ -138,7 +138,7 @@ An automated build and test verification pipeline is established using GitHub Ac
 Device compatibility and verification results tested by developers and users are documented in [VERIFICATION_LIST.md](VERIFICATION_LIST.md).
 
 ## 💖 Support the Developer
-Optional Bronze, Silver and Gold tips support development and provide commemorative badges. New sales of the Koyomi badge ended on November 19, 2026; existing badges are retained. Automatic free grants through December 31, 2027 (Japan time) and badge details were introduced in 2.1.9 (52), published on November 20, 2026 at 06:59 JST, and remain available in the current 2.1.24 (67). See [the Koyomi policy and verification record](docs/KOYOMI_FREE_BADGE_2026-11-19.ja.md).
+Optional Bronze, Silver and Gold tips support development and provide commemorative badges. New sales of the Koyomi badge ended on November 19, 2026; existing badges are retained. Automatic free grants through December 31, 2027 (Japan time) and badge details were introduced in 2.1.9 (52), published on November 20, 2026 at 06:59 JST, and remain available in the current 2.1.25 (68). See [the Koyomi policy and verification record](docs/KOYOMI_FREE_BADGE_2026-11-19.ja.md).
 
 ## 🐛 Reporting Issues & Bug Reports
 If you encounter any bugs, crashes, or unexpected behavior, please open an issue on [GitHub Issues](https://github.com/tyamada/MihirakiPDFViewer_Android/issues). 
@@ -157,6 +157,10 @@ This project was developed with the assistance of AI:
 - **Modifications, Feature Implementation & Bug Fixes**: [Gemini 3.0 Flash Preview](https://deepmind.google/technologies/gemini/flash/) (via Android Studio)
 
 ## 📜 Version History
+
+- **v2.1.25 (Code 68) — published December 9, 2026**
+  - Added Turkish (`tr` / `tr-TR`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **28 app UI languages**, **29 Google Play store listing languages**, and **84 localized GitHub Pages**).
+  - Expanded Google Play distribution to **89 countries/regions** by adding Turkey (`tr-TR`), Kenya (`en-US`), and Nigeria (`en-US`). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
 
 - **v2.1.24 (Code 67) — published December 8, 2026**
   - Added Finnish (`fi` / `fi-FI`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **27 app UI languages**, **28 Google Play store listing languages**, and **81 localized GitHub Pages**).
