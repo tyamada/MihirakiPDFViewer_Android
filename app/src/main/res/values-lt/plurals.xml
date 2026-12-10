@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Išsaugotas žurnalo įrašas: %d</item>
+    <item quantity="few">Išsaugoti žurnalo įrašai: %d</item>
+    <item quantity="many">Išsaugotų žurnalo įrašų: %d</item>
+    <item quantity="other">Išsaugotų žurnalo įrašų: %d</item>
+  </plurals>
+</resources>

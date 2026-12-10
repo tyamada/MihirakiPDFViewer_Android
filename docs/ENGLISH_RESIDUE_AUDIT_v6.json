@@ -1204,6 +1204,24 @@
       "key": "saf_resolver_label",
       "source": "ContentResolver (SAF)",
       "reason": "Technical Android Storage Access Framework API name retained in English."
+    },
+    {
+      "resource_folder": "values-lt",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "reason": "Technical Android/API proper name retained in English."
+    },
+    {
+      "resource_folder": "values-lt",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "reason": "Technical Google Play API proper name retained in English."
+    },
+    {
+      "resource_folder": "values-lt",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "reason": "Technical Android Storage Access Framework API name retained in English."
     }
   ],
   "reviewed_technical_loanword_sentences": [
