@@ -1240,6 +1240,30 @@
       "key": "saf_resolver_label",
       "source": "ContentResolver (SAF)",
       "reason": "Technical Android Storage Access Framework API name retained in English."
+    },
+    {
+      "resource_folder": "values-et",
+      "key": "ok",
+      "source": "OK",
+      "reason": "Standard universal confirmation label used in Estonian UI."
+    },
+    {
+      "resource_folder": "values-et",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "reason": "Technical Android/API proper name retained in English."
+    },
+    {
+      "resource_folder": "values-et",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "reason": "Technical Google Play API proper name retained in English."
+    },
+    {
+      "resource_folder": "values-et",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "reason": "Technical Android Storage Access Framework API name retained in English."
     }
   ],
   "reviewed_technical_loanword_sentences": [
