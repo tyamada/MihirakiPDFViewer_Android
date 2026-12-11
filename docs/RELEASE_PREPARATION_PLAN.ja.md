@@ -438,7 +438,7 @@ RELEASE_READINESS_2.1.4_44.ja.mdを現在の準備状況の正本とする。実
 - **Play Console API 登録・3 地域追加・自動公開完了（`管理対象の公開: オフ`）**：
   - `2.1.35 (78)` AAB（SHA-256: `6c64cf258a115b6de18aba521954d21bbe9a6a4df21bffdc770b70ec9eed69d3`）を内部テストへアップロード（edit `15284444973418389457`）、`sw` 掲載文（`Mihiraki: Kisomaji PDF Kurasa2`）＋24-bit RGB スクリーンショット 2 枚を登録（edit `16165296687846594513`）。
   - エチオピア・アンゴラ・ベナンの 3 地域を追加（118 → **121 か国・地域**、既存 118 地域の価格変更なし）。
-  - 製品版 `78 (2.1.35)` 昇格・3 地域追加・`sw` 掲載情報の 3 件を `管理対象の公開: オフ` で審査提出（送信 ID `97`、2026-12-11 04:07 JST）し、**2026-12-11 04:31 JST 審査通過・自動公開完了**（残件 0 件・警告なし）。国指定公開ページ HTTP 200・タイトル反映を確認済み（`KE/sw`・`TZ/sw`: `Mihiraki: Kisomaji PDF Kurasa2`、`ET/en`: `Mihiraki: Two-Page PDF Reader`、`AO/pt`: `MihirakiPDFViewer: Duplas`、`BJ/fr`: `MihirakiPDFViewer: Double page`）。追跡日程：`D+7`（2026-12-18）・`D+28`（2027-01-08）。
+  - 製品版 `78 (2.1.35)` 昇格・3 地域追加・`sw` 掲載情報の 3 件を `管理対象の公開: オフ` で審査提出（送信 ID `97`、2026-12-11 04:07 JST）し、**2026-12-11 04:31 JST 審査通過・自動公開完了**（残件 0 件・警告なし）。国指定公開ページ HTTP 200・タイトル反映を確認済み（`KE/sw`・`TZ/sw`: `Mihiraki: Kisomaji PDF Kurasa2`、`ET/en`: `Mihiraki: Two-Page PDF Reader`、`AO/pt`: `MihirakiPDFViewer: Duplas`、`BJ/fr`: `MihirakiPDFViewer: Double page`）。X 告知投稿完了（`https://x.com/tyamada22/status/2131194058853007364`、投稿者が手動投稿）。追跡日程：`D+7`（2026-12-18）・`D+28`（2027-01-08）。
 
 ## 47〜49の候補と検証経緯（2026年11月19日、日本時間）
 
