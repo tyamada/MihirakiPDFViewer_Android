@@ -138,7 +138,7 @@ An automated build and test verification pipeline is established using GitHub Ac
 Device compatibility and verification results tested by developers and users are documented in [VERIFICATION_LIST.md](VERIFICATION_LIST.md).
 
 ## 💖 Support the Developer
-Optional Bronze, Silver and Gold tips support development and provide commemorative badges. New sales of the Koyomi badge ended on November 19, 2026; existing badges are retained. Automatic free grants through December 31, 2027 (Japan time) and badge details were introduced in 2.1.9 (52), published on November 20, 2026 at 06:59 JST, and remain available in the current 2.1.35 (78). See [the Koyomi policy and verification record](docs/KOYOMI_FREE_BADGE_2026-11-19.ja.md).
+Optional Bronze, Silver and Gold tips support development and provide commemorative badges. New sales of the Koyomi badge ended on November 19, 2026; existing badges are retained. Automatic free grants through December 31, 2027 (Japan time) and badge details were introduced in 2.1.9 (52), published on November 20, 2026 at 06:59 JST, and remain available in the current 2.1.36 (79). See [the Koyomi policy and verification record](docs/KOYOMI_FREE_BADGE_2026-11-19.ja.md).
 
 ## 🐛 Reporting Issues & Bug Reports
 If you encounter any bugs, crashes, or unexpected behavior, please open an issue on [GitHub Issues](https://github.com/tyamada/MihirakiPDFViewer_Android/issues). 
@@ -157,6 +157,10 @@ This project was developed with the assistance of AI:
 - **Modifications, Feature Implementation & Bug Fixes**: [Gemini 3.0 Flash Preview](https://deepmind.google/technologies/gemini/flash/) (via Android Studio)
 
 ## 📜 Version History
+
+- **v2.1.36 (Code 79) — published December 13, 2026**
+  - Added Bengali (`bn` / `bn-BD`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **39 app UI languages**, **40 Google Play store listing languages**, and **117 localized GitHub Pages**).
+  - Expanded Google Play distribution to **124 countries/regions** by adding Bangladesh (`bn-BD`), Togo (`fr-FR`), and Gabon (`fr-FR`). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
 
 - **v2.1.35 (Code 78) — published December 11, 2026**
   - Added Swahili (`sw`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **38 app UI languages**, **39 Google Play store listing languages**, and **114 localized GitHub Pages**, kicking off Phase 2).
