@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">சேமிக்கப்பட்ட பதிவு வரி: %d</item>
+    <item quantity="other">சேமிக்கப்பட்ட பதிவு வரிகள்: %d</item>
+  </plurals>
+</resources>
