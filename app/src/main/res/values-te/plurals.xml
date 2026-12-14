@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">సేవ్ చేసిన లాగ్ లైన్: %d</item>
+    <item quantity="other">సేవ్ చేసిన లాగ్ లైన్లు: %d</item>
+  </plurals>
+</resources>
