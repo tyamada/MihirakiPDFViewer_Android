@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_logs_title">
+        <item quantity="zero">لا توجد أسطر سجل محفوظة (%d)</item>
+        <item quantity="one">سطر سجل محفوظ: %d</item>
+        <item quantity="two">سطرا سجل محفوظان: %d</item>
+        <item quantity="few">أسطر سجل محفوظة: %d</item>
+        <item quantity="many">سطر سجل محفوظ: %d</item>
+        <item quantity="other">أسطر سجل محفوظة: %d</item>
+    </plurals>
+</resources>
