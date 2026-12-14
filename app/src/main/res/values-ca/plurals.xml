@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_logs_title">
+        <item quantity="one">Línia de registre desada: %d</item>
+        <item quantity="other">Línies de registre desades: %d</item>
+    </plurals>
+</resources>
