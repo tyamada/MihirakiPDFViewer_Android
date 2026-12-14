@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="saved_logs_title">
+        <item quantity="one">Linha de registo guardada: %d</item>
+        <item quantity="other">Linhas de registo guardadas: %d</item>
+    </plurals>
+</resources>
