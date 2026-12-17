@@ -1528,6 +1528,24 @@
       "key": "saf_resolver_label",
       "source": "ContentResolver (SAF)",
       "reason": "Technical Android framework class/protocol name kept in English"
+    },
+    {
+      "resource_folder": "values-ml",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "reason": "Technical Android framework API proper name kept in English"
+    },
+    {
+      "resource_folder": "values-ml",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "reason": "Technical Google Play API proper name kept in English"
+    },
+    {
+      "resource_folder": "values-ml",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "reason": "Technical Android framework class/protocol name kept in English"
     }
   ],
   "reviewed_technical_loanword_sentences": [

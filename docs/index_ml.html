@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - രണ്ട്-പേജ്, R2L PDF റീഡർ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Android-ൽ രണ്ട്-പേജ് കാഴ്ചയ്ക്കും വലത്തുനിന്ന് ഇടത്തോട്ടുള്ള (R2L) വായനയ്ക്കും അനുയോജ്യമായ ആധുനിക PDF റീഡർ</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+          <option value="index.html">English</option>
+          <option value="index_ja.html">日本語</option>
+          <option value="index_ko.html">한국어</option>
+          <option value="index_zh-CN.html">简体中文</option>
+          <option value="index_zh-TW.html">繁體中文</option>
+          <option value="index_de.html">Deutsch</option>
+          <option value="index_fr.html">Français</option>
+          <option value="index_es.html">Español</option>
+          <option value="index_pt.html">Português</option>
+          <option value="index_pt_pt.html">Português (Portugal)</option>
+          <option value="index_it.html">Italiano</option>
+          <option value="index_id.html">Bahasa Indonesia</option>
+          <option value="index_ms.html">Bahasa Melayu</option>
+          <option value="index_vi.html">Tiếng Việt</option>
+          <option value="index_fil.html">Filipino</option>
+          <option value="index_th.html">ไทย</option>
+          <option value="index_hi.html">हिन्दी</option>
+          <option value="index_ne.html">नेपाली</option>
+          <option value="index_nl.html">Nederlands</option>
+          <option value="index_sv.html">Svenska</option>
+          <option value="index_da.html">Dansk</option>
+          <option value="index_nb.html">Norsk bokmål</option>
+          <option value="index_fi.html">Suomi</option>
+          <option value="index_pl.html">Polski</option>
+          <option value="index_cs.html">Čeština</option>
+          <option value="index_sk.html">Slovenčina</option>
+          <option value="index_hu.html">Magyar</option>
+          <option value="index_ro.html">Română</option>
+          <option value="index_el.html">Ελληνικά</option>
+          <option value="index_tr.html">Türkçe</option>
+          <option value="index_uk.html">Українська</option>
+          <option value="index_hr.html">Hrvatski</option>
+          <option value="index_bg.html">Български</option>
+          <option value="index_sl.html">Slovenščina</option>
+          <option value="index_lt.html">Lietuvių</option>
+          <option value="index_lv.html">Latviešu</option>
+          <option value="index_et.html">Eesti</option>
+          <option value="index_sr.html">Српски</option>
+          <option value="index_sw.html">Kiswahili</option>
+          <option value="index_bn.html">বাংলা</option>
+          <option value="index_ta.html">தமிழ்</option>
+          <option value="index_te.html">తెలుగు</option>
+          <option value="index_ca.html">Català</option>
+          <option value="index_ar.html">العربية</option>
+          <option value="index_he.html">עברית</option>
+          <option value="index_fa.html">فارسی</option>
+          <option value="index_ur.html">اردو</option>
+          <option value="index_mr.html">मराठी</option>
+          <option value="index_gu.html">ગુજરાતી</option>
+          <option value="index_kn.html">ಕನ್ನಡ</option>
+          <option value="index_ml.html" selected>മലയാളം</option>
+        </select>
+        <a href="support_ml.html">സഹായം</a>
+        <a href="privacy_ml.html">സ്വകാര്യതാ നയം</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ പ്രധാന സവിശേഷതകൾ</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 സുഗമമായ രണ്ട്-പേജ് കാഴ്ച</h3>
+                <p>രണ്ട് പേജുകൾ അടുത്തടുത്ത് കാണുക — മാംഗയ്ക്കും ചിത്രപുസ്തകങ്ങൾക്കും അനുയോജ്യം.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 സ്വാഭാവിക R2L പിന്തുണ</h3>
+                <p>വലത്തുനിന്ന് ഇടത്തോട്ടുള്ള വായനാ ക്രമം, അനുയോജ്യമായ സ്ലൈഡർ, സ്വൈപ്പ് ആംഗ്യങ്ങൾ എന്നിവയ്ക്ക് പൂർണ്ണ പിന്തുണ.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 ഓട്ടോ-ഡിറ്റക്ഷൻ</h3>
+                <p>PDF മെറ്റാഡാറ്റയിൽ നിന്ന് പേജ് ലേഔട്ടും വായനാ ദിശയും സ്വയമേവ തിരിച്ചറിയുന്നു.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 കൃത്യമായ തിരയൽ</h3>
+                <p>മഞ്ഞ പശ്ചാത്തലവും ചുവപ്പ് ബോർഡറും സഹിതം വേഗതയേറിയതും വ്യക്തവുമായ ടെക്സ്റ്റ് തിരയൽ.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 സ്ക്രീൻഷോട്ടുകൾ</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 മാതൃകാ PDF-കൾ</h2>
+        <p>താഴെ പറയുന്ന മാതൃകാ PDF-കൾ ഉപയോഗിച്ച് ആപ്പ് പരീക്ഷിക്കുക:</p>
+        <p>14 ഭാഷകളിൽ (17 പ്രാദേശിക പതിപ്പുകൾ) ഓരോന്നിലും 3 അധ്യായങ്ങളുമായി ആകെ 51 മാതൃകാ PDF-കൾ ലഭ്യമാണ്.</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">മാതൃകാ PDF ഡൗൺലോഡ് പേജ് തുറക്കുക</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ സ്വകാര്യതയ്ക്ക് മുൻഗണന</h2>
+        <p>MihirakiPDFViewer സ്വകാര്യത മനസ്സിൽ വെച്ചാണ് നിർമ്മിച്ചിരിക്കുന്നത്.</p>
+        <ul>
+            <li>എല്ലാ PDF പ്രോസസ്സിംഗും നിങ്ങളുടെ ഉപകരണത്തിൽ പ്രാദേശികമായി നടക്കുന്നു.</li>
+            <li>നിങ്ങളുടെ ഡോക്യുമെന്റുകൾ ഒരിക്കലും ബാഹ്യ സെർവറുകളിലേക്ക് അപ്‌ലോഡ് ചെയ്യില്ല.</li>
+            <li>അനാവശ്യ അനുമതികൾ ആവശ്യമില്ല.</li>
+        </ul>
+        <p><small id="network-features">PDF നിങ്ങളുടെ ഉപകരണത്തിൽ പ്രോസസ്സ് ചെയ്യപ്പെടുന്നു. മാതൃകാ ഡൗൺലോഡ്, ക്ലൗഡ് സേവനങ്ങൾ, അപ്ഡേറ്റ് പരിശോധന, ഐച്ഛിക പിന്തുണാ വാങ്ങലുകൾ എന്നിവ നെറ്റ്‌വർക്ക് കണക്ഷൻ ഉപയോഗിക്കുന്നു.</small></p>
+    </section>
+
+    <section>
+        <h2>💰 വില</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>സൗജന്യവും പരസ്യരഹിതവും</strong></p>
+            <p>ഈ ആപ്പ് പൂർണ്ണമായും സൗജന്യമാണ്. PDF വായന, രണ്ട്-പേജ് കാഴ്ച, തിരയൽ എന്നിവയുൾപ്പെടെ എല്ലാ പ്രധാന സവിശേഷതകളും പരിധികളില്ലാതെ ലഭ്യമാണ്.</p>
+            <p><small>*ഡെവലപ്പറെ പിന്തുണയ്ക്കാൻ ഐച്ഛിക ഇൻ-ആപ്പ് ടിപ്പുകൾ ലഭ്യമാണ്. പിന്തുണയ്ക്കുന്നവർക്ക് ക്രമീകരണ സ്ക്രീനിൽ സ്മാരക ബാഡ്ജ് ദൃശ്യമാകും.</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Google Play-യിൽ നേടുക</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.47-sideload-test.1" target="_blank" rel="noopener noreferrer">പരീക്ഷണ സൈഡ്‌ലോഡ് APK (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>മാതൃകാ PDF-കൾ ഏറ്റവും പുതിയ അധ്യായത്തിൽ നിന്ന് ആരംഭിക്കുന്നു. അധ്യായം 1 മുതൽ ആരംഭിക്കാൻ നിങ്ങൾക്ക് മാറാം. ക്രമം സംരക്ഷിക്കപ്പെടുകയും ഭാഷാ ഫിൽട്ടറിലും ബാധകമാകുകയും ചെയ്യും.</p></section>
+    <section class="section" id="video-guides">
+        <h2>വീഡിയോ ഗൈഡുകൾ</h2>
+        <p>വീഡിയോകൾ ഇംഗ്ലീഷിലാണ്, YouTube-ൽ തുറക്കും.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">പരിചയം</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">പൂർണ്ണ ദ്രുത ഗൈഡ്</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">ട്യൂട്ടോറിയൽ പ്ലേലിസ്റ്റ് (5 വീഡിയോകൾ)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
