@@ -558,7 +558,7 @@ RELEASE_READINESS_2.1.4_44.ja.mdを現在の準備状況の正本とする。実
 - **Play Console API 登録・3 地域追加・自動公開完了（`管理対象の公開: オフ`）**：
   - `2.1.47 (90)` AAB（SHA-256: `21e6d1ec23f4d8df6d855f8200615865e55897dc5f5423bf40fc853abe8860de`）を内部テストへアップロード（edit `05442132288968051483`）、`kn-IN` 掲載文（`Mihiraki: 2-ಪುಟ PDF ರೀಡರ್`）＋24-bit RGB スクリーンショット 2 枚を登録（edit `14282006294867736959`）。
   - サンマリノ・モナコ・リヒテンシュタインの 3 地域を追加（154 → **157 か国・地域**、既存 154 地域の価格変更なし）。
-  - 製品版 `90 (2.1.47)` 昇格・3 地域追加・`kn-IN` 掲載情報の 3 件を `管理対象の公開: オフ` で審査提出（送信 ID `121`、2026-12-18 04:23 JST）し、**2026-12-18 04:55 JST 審査通過・自動公開完了**（残件 0 件・警告なし、**アプリ UI 50 言語・GitHub Pages 150 ページ到達**）。国指定公開ページ HTTP 200・タイトル反映を確認済み（`IN/kn`: `Mihiraki: 2-ಪುಟ PDF ರೀಡರ್`、`SM/it`: `Mihiraki: PDF a doppia pagina`、`MC/fr`: `MihirakiPDFViewer: Double page`、`LI/de`: `MihirakiPDFViewer: Doppelseite`）。追跡日程：`D+7`（2026-12-25）・`D+28`（2027-01-15）。
+  - 製品版 `90 (2.1.47)` 昇格・3 地域追加・`kn-IN` 掲載情報の 3 件を `管理対象の公開: オフ` で審査提出（送信 ID `121`、2026-12-18 04:23 JST）し、**2026-12-18 04:55 JST 審査通過・自動公開完了**（残件 0 件・警告なし、**アプリ UI 50 言語・GitHub Pages 150 ページ到達**）。国指定公開ページ HTTP 200・タイトル反映を確認済み（`IN/kn`: `Mihiraki: 2-ಪುಟ PDF ರೀಡರ್`、`SM/it`: `Mihiraki: PDF a doppia pagina`、`MC/fr`: `MihirakiPDFViewer: Double page`、`LI/de`: `MihirakiPDFViewer: Doppelseite`）。X 告知投稿完了（`https://x.com/tyamada22/status/2133708171705532742`）。サイドロード試験公開版も 50 言語の節目として `v2.1.47-sideload-test.1`（50 言語対応、APK SHA-256: `2c241926b8c8890a61c669f510b447d67b20d0e23a2b591e4a6614807c1c48cb`、証明書 SHA-256: `ec3129c4924e5a0472b8cddc5a327d07b527b029ea800f05b1508fcc89f56dfa`）へ更新済み。追跡日程：`D+7`（2026-12-25）・`D+28`（2027-01-15）。
 
 ## 47〜49の候補と検証経緯（2026年11月19日、日本時間）
 
