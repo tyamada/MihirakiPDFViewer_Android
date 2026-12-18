@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="other">သိမ်းဆည်းထားသော မှတ်တမ်းများ- %d ကြောင်း</item>
+  </plurals>
+</resources>
