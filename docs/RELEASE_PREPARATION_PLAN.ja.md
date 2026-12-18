@@ -560,6 +560,16 @@ RELEASE_READINESS_2.1.4_44.ja.mdを現在の準備状況の正本とする。実
   - サンマリノ・モナコ・リヒテンシュタインの 3 地域を追加（154 → **157 か国・地域**、既存 154 地域の価格変更なし）。
   - 製品版 `90 (2.1.47)` 昇格・3 地域追加・`kn-IN` 掲載情報の 3 件を `管理対象の公開: オフ` で審査提出（送信 ID `121`、2026-12-18 04:23 JST）し、**2026-12-18 04:55 JST 審査通過・自動公開完了**（残件 0 件・警告なし、**アプリ UI 50 言語・GitHub Pages 150 ページ到達**）。国指定公開ページ HTTP 200・タイトル反映を確認済み（`IN/kn`: `Mihiraki: 2-ಪುಟ PDF ರೀಡರ್`、`SM/it`: `Mihiraki: PDF a doppia pagina`、`MC/fr`: `MihirakiPDFViewer: Double page`、`LI/de`: `MihirakiPDFViewer: Doppelseite`）。X 告知投稿完了（`https://x.com/tyamada22/status/2133708171705532742`）。サイドロード試験公開版も 50 言語の節目として `v2.1.47-sideload-test.1`（50 言語対応、APK SHA-256: `2c241926b8c8890a61c669f510b447d67b20d0e23a2b591e4a6614807c1c48cb`、証明書 SHA-256: `ec3129c4924e5a0472b8cddc5a327d07b527b029ea800f05b1508fcc89f56dfa`）へ更新済み。追跡日程：`D+7`（2026-12-25）・`D+28`（2027-01-15）。
 
+## 2026-12-18 マラヤーラム語対応（2.1.48 / 91）・3地域追加（160地域到達）・自動公開完了
+
+- **マラヤーラム語（`ml` / `ml-IN`）対応実装・検証（`29f1e32`）**：
+  - `values-ml/strings.xml`（222 キー）・`values-ml/plurals.xml`（`one`/`other`）、`docs/{index,support,privacy}_ml.html`（全 153 ページドロップダウン同期・サンプルリンク含む）、`store_listing/STORE_LISTING.ml.md`（`25/72/2709`）、`docs/ENGLISH_RESIDUE_AUDIT_v6.json`、`scripts/sample_public_catalog.py` を同期追加。
+  - エミュレータ（`Smartphone_6.3`）で通常（`1.0x`）・大フォント（`1.5x`）の折返しを確認し、1.5x 拡大時の下部バナー内ボタン折返しを解消（`badge_view_details`・`koyomi_badge_granted_notice` 簡潔化）。全 CI 検証・単体テスト・Lint・`bundlePlayRelease` をエラー 0 で通過。
+- **Play Console API 登録・3 地域追加・自動公開完了（`管理対象の公開: オフ`）**：
+  - `2.1.48 (91)` AAB（SHA-256: `6e8c32cadb72483fbdaa6748a50270123720a730219b7e37e45ce774b4022f19`）を内部テストへアップロード（edit `17513052484288494654`）、`ml-IN` 掲載文（`Mihiraki: 2-പേജ് PDF റീഡർ`）＋24-bit RGB スクリーンショット 2 枚を登録（edit `00662677635079309538`）。
+  - ジブラルタル・アルバ・イランの 3 地域を追加（157 → **160 か国・地域到達**、既存 157 地域の価格変更なし）。
+  - 製品版 `91 (2.1.48)` 昇格・3 地域追加・`ml-IN` 掲載情報の 3 件を `管理対象の公開: オフ` で審査提出（送信 ID `123`、2026-12-18 08:51 JST）し、**2026-12-18 09:16 JST 審査通過・自動公開完了**（残件 0 件・警告なし）。国指定公開ページ HTTP 200・タイトル反映を確認済み（`IN/ml`: `Mihiraki: 2-പേജ് PDF റീഡർ`、`GI/en`: `Mihiraki: Two-Page PDF Reader`、`AW/nl`: `Mihiraki: 2-pagina PDF-lezer`、`IR/fa`: `Mihiraki: خواننده PDF دوصفحه`）。追跡日程：`D+7`（2026-12-25）・`D+28`（2027-01-15）。
+
 ## 47〜49の候補と検証経緯（2026年11月19日、日本時間）
 
 - **2.1.7（47）から49への直接更新試行。** moto g24に入っていたPlay配布版47へ、ローカル署名の49 APKを上書きしようとしたところ、署名の不一致で拒否された。47と端末データを保持し、同一ソースの別アプリIDのRelease/R8版で画面操作を確認した。
