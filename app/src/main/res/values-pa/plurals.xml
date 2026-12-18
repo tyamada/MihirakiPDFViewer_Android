@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">ਸੰਭਾਲੀ ਲੌਗ ਲਾਈਨ: %d</item>
+    <item quantity="other">ਸੰਭਾਲੀਆਂ ਲੌਗ ਲਾਈਨਾਂ: %d</item>
+  </plurals>
+</resources>

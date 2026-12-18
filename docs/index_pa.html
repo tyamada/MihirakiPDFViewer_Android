@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - ਦੋ-ਪੰਨਾ ਅਤੇ R2L PDF ਰੀਡਰ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Android ’ਤੇ ਦੋ-ਪੰਨਾ ਦ੍ਰਿਸ਼ ਅਤੇ ਸੱਜੇ ਤੋਂ ਖੱਬੇ (R2L) ਪੜ੍ਹਨ ਲਈ ਅਨੁਕੂਲਿਤ ਆਧੁਨਿਕ PDF ਰੀਡਰ</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+          <option value="index.html">English</option>
+          <option value="index_ja.html">日本語</option>
+          <option value="index_ko.html">한국어</option>
+          <option value="index_zh-CN.html">简体中文</option>
+          <option value="index_zh-TW.html">繁體中文</option>
+          <option value="index_de.html">Deutsch</option>
+          <option value="index_fr.html">Français</option>
+          <option value="index_es.html">Español</option>
+          <option value="index_pt.html">Português</option>
+          <option value="index_pt_pt.html">Português (Portugal)</option>
+          <option value="index_it.html">Italiano</option>
+          <option value="index_id.html">Bahasa Indonesia</option>
+          <option value="index_ms.html">Bahasa Melayu</option>
+          <option value="index_vi.html">Tiếng Việt</option>
+          <option value="index_fil.html">Filipino</option>
+          <option value="index_th.html">ไทย</option>
+          <option value="index_hi.html">हिन्दी</option>
+          <option value="index_ne.html">नेपाली</option>
+          <option value="index_nl.html">Nederlands</option>
+          <option value="index_sv.html">Svenska</option>
+          <option value="index_da.html">Dansk</option>
+          <option value="index_nb.html">Norsk bokmål</option>
+          <option value="index_fi.html">Suomi</option>
+          <option value="index_pl.html">Polski</option>
+          <option value="index_cs.html">Čeština</option>
+          <option value="index_sk.html">Slovenčina</option>
+          <option value="index_hu.html">Magyar</option>
+          <option value="index_ro.html">Română</option>
+          <option value="index_el.html">Ελληνικά</option>
+          <option value="index_tr.html">Türkçe</option>
+          <option value="index_uk.html">Українська</option>
+          <option value="index_hr.html">Hrvatski</option>
+          <option value="index_bg.html">Български</option>
+          <option value="index_sl.html">Slovenščina</option>
+          <option value="index_lt.html">Lietuvių</option>
+          <option value="index_lv.html">Latviešu</option>
+          <option value="index_et.html">Eesti</option>
+          <option value="index_sr.html">Српски</option>
+          <option value="index_sw.html">Kiswahili</option>
+          <option value="index_bn.html">বাংলা</option>
+          <option value="index_ta.html">தமிழ்</option>
+          <option value="index_te.html">తెలుగు</option>
+          <option value="index_ca.html">Català</option>
+          <option value="index_ar.html">العربية</option>
+          <option value="index_he.html">עברית</option>
+          <option value="index_fa.html">فارسی</option>
+          <option value="index_ur.html">اردو</option>
+          <option value="index_mr.html">मराठी</option>
+          <option value="index_gu.html">ગુજરાતી</option>
+          <option value="index_kn.html">ಕನ್ನಡ</option>
+          <option value="index_ml.html">മലയാളം</option>
+          <option value="index_pa.html" selected>ਪੰਜਾਬੀ</option>
+        </select>
+        <a href="support_pa.html">ਮਦਦ</a>
+        <a href="privacy_pa.html">ਗੋਪਨੀਯਤਾ ਨੀਤੀ</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 ਸੁਗਮ ਦੋ-ਪੰਨਾ ਦ੍ਰਿਸ਼</h3>
+                <p>ਦੋ ਪੰਨੇ ਨਾਲੋ-ਨਾਲ ਵੇਖੋ — ਮਾਂਗਾ ਅਤੇ ਤਸਵੀਰ ਕਿਤਾਬਾਂ ਲਈ ਢੁਕਵਾਂ।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 ਕੁਦਰਤੀ R2L ਸਮਰਥਨ</h3>
+                <p>ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਪੜ੍ਹਨ ਕ੍ਰਮ, ਅਨੁਕੂਲ ਸਲਾਈਡਰ ਅਤੇ ਸਵਾਈਪ ਇਸ਼ਾਰਿਆਂ ਦਾ ਪੂਰਾ ਸਮਰਥਨ।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 ਆਟੋ-ਡਿਟੈਕਸ਼ਨ</h3>
+                <p>PDF ਮੈਟਾਡਾਟਾ ਤੋਂ ਪੰਨਾ ਲੇਆਊਟ ਅਤੇ ਪੜ੍ਹਨ ਦੀ ਦਿਸ਼ਾ ਆਪਣੇ ਆਪ ਪਛਾਣਦਾ ਹੈ।</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 ਸਟੀਕ ਖੋਜ</h3>
+                <p>ਪੀਲੇ ਪਿਛੋਕੜ ਅਤੇ ਲਾਲ ਫ਼ਰੇਮ ਨਾਲ ਤੇਜ਼ ਅਤੇ ਸਪਸ਼ਟ ਲਿਖਤ ਖੋਜ।</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 ਸਕ੍ਰੀਨਸ਼ਾਟ</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 ਨਮੂਨਾ PDF</h2>
+        <p>ਹੇਠ ਲਿਖੀਆਂ ਨਮੂਨਾ PDF ਨਾਲ ਐਪ ਅਜ਼ਮਾਓ:</p>
+        <p>14 ਭਾਸ਼ਾਵਾਂ (17 ਖੇਤਰੀ ਸੰਸਕਰਣਾਂ) ਵਿੱਚ ਹਰੇਕ ਦੇ 3 ਅਧਿਆਇਆਂ ਸਮੇਤ ਕੁੱਲ 51 ਨਮੂਨਾ PDF ਉਪਲਬਧ ਹਨ।</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">ਨਮੂਨਾ PDF ਡਾਊਨਲੋਡ ਪੰਨਾ ਖੋਲ੍ਹੋ</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ ਗੋਪਨੀਯਤਾ ਪਹਿਲਾਂ</h2>
+        <p>MihirakiPDFViewer ਗੋਪਨੀਯਤਾ ਨੂੰ ਧਿਆਨ ਵਿੱਚ ਰੱਖ ਕੇ ਬਣਾਇਆ ਗਿਆ ਹੈ।</p>
+        <ul>
+            <li>ਸਾਰੀ PDF ਪ੍ਰਕਿਰਿਆ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ’ਤੇ ਸਥਾਨਕ ਤੌਰ ’ਤੇ ਹੁੰਦੀ ਹੈ।</li>
+            <li>ਤੁਹਾਡੇ ਦਸਤਾਵੇਜ਼ ਕਦੇ ਵੀ ਬਾਹਰੀ ਸਰਵਰ ’ਤੇ ਅੱਪਲੋਡ ਨਹੀਂ ਕੀਤੇ ਜਾਂਦੇ।</li>
+            <li>ਬੇਲੋੜੀਆਂ ਇਜਾਜ਼ਤਾਂ ਦੀ ਲੋੜ ਨਹੀਂ।</li>
+        </ul>
+        <p><small id="network-features">PDF ਤੁਹਾਡੇ ਡਿਵਾਈਸ ’ਤੇ ਪ੍ਰੋਸੈਸ ਹੁੰਦੀ ਹੈ। ਨਮੂਨਾ ਡਾਊਨਲੋਡ, ਕਲਾਊਡ ਸੇਵਾਵਾਂ, ਅੱਪਡੇਟ ਜਾਂਚ ਅਤੇ ਵਿਕਲਪਿਕ ਸਹਿਯੋਗ ਖਰੀਦਦਾਰੀ ਨੈੱਟਵਰਕ ਕਨੈਕਸ਼ਨ ਵਰਤਦੀਆਂ ਹਨ।</small></p>
+    </section>
+
+    <section>
+        <h2>💰 ਕੀਮਤ</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>ਮੁਫ਼ਤ ਅਤੇ ਵਿਗਿਆਪਨ-ਰਹਿਤ</strong></p>
+            <p>ਇਹ ਐਪ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮੁਫ਼ਤ ਹੈ। PDF ਪੜ੍ਹਨਾ, ਦੋ-ਪੰਨਾ ਦ੍ਰਿਸ਼ ਅਤੇ ਖੋਜ ਸਮੇਤ ਸਾਰੀਆਂ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਬਿਨਾਂ ਕਿਸੇ ਪਾਬੰਦੀ ਦੇ ਉਪਲਬਧ ਹਨ।</p>
+            <p><small>*ਡਿਵੈਲਪਰ ਦੇ ਸਹਿਯੋਗ ਲਈ ਵਿਕਲਪਿਕ ਇਨ-ਐਪ ਟਿੱਪਸ ਉਪਲਬਧ ਹਨ। ਸਹਿਯੋਗੀਆਂ ਨੂੰ ਸੈਟਿੰਗਾਂ ਸਕ੍ਰੀਨ ’ਤੇ ਯਾਦਗਾਰੀ ਬੈਜ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ।</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Google Play ’ਤੇ ਪ੍ਰਾਪਤ ਕਰੋ</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.47-sideload-test.1" target="_blank" rel="noopener noreferrer">ਟੈਸਟ ਸਾਈਡਲੋਡ APK (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>ਨਮੂਨਾ PDF ਨਵੀਨਤਮ ਅਧਿਆਏ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀਆਂ ਹਨ। ਤੁਸੀਂ ਅਧਿਆਏ 1 ਤੋਂ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਬਦਲ ਸਕਦੇ ਹੋ। ਕ੍ਰਮ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਭਾਸ਼ਾ ਫ਼ਿਲਟਰ ’ਤੇ ਵੀ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।</p></section>
+    <section class="section" id="video-guides">
+        <h2>ਵੀਡੀਓ ਗਾਈਡ</h2>
+        <p>ਵੀਡੀਓ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹਨ ਅਤੇ YouTube ’ਤੇ ਖੁੱਲ੍ਹਦੇ ਹਨ।</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">ਜਾਣ-ਪਛਾਣ</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">ਪੂਰੀ ਤੇਜ਼ ਗਾਈਡ</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">ਟਿਊਟੋਰਿਅਲ ਪਲੇਲਿਸਟ (5 ਵੀਡੀਓ)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
