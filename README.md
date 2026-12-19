@@ -158,6 +158,10 @@ This project was developed with the assistance of AI:
 
 ## 📜 Version History
 
+- **v2.1.53 (Code 96) — published December 19, 2026**
+  - Added Lao (`lo` / `lo-LA`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **56 app UI languages**, **57 Google Play store listing languages**, and **168 localized GitHub Pages**).
+  - Expanded Google Play distribution to **175 countries/regions** (3 undelivered remaining out of 178) by adding Mongolia (`en-US`), Laos (`lo-LA`), and Russia (`en-US`). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
 - **v2.1.52 (Code 95) — published December 19, 2026**
   - Added Burmese (`my` / `my-MM`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **55 app UI languages**, **56 Google Play store listing languages**, and **165 localized GitHub Pages**).
   - Expanded Google Play distribution to **172 countries/regions** (6 undelivered remaining out of 178) by adding Belarus (`en-US`), Bosnia and Herzegovina (`hr`), and Myanmar (Burma) (`my-MM`). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
