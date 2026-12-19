@@ -1672,6 +1672,36 @@
       "old": "ContentResolver (SAF)",
       "reason": "Conventional UI confirmation / technical identifier",
       "resource_folder": "values-lo"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-mk/strings.xml",
+      "locale": "mk",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-mk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-mk/strings.xml",
+      "locale": "mk",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-mk"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-mk/strings.xml",
+      "locale": "mk",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-mk"
     }
   ],
   "reviewed_technical_loanword_sentences": [

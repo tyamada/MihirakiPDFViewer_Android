@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MihirakiPDFViewer - PDF читач за две страници и R2L</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>MihirakiPDFViewer</h1>
+        <p>Модерен PDF читач за Android оптимизиран за приказ на две страници и читање од десно кон лево (R2L)</p>
+    </header>
+
+    <nav>
+        <select aria-label="Language" onchange="location = this.value;">
+          <option value="index.html">English</option>
+          <option value="index_ja.html">日本語</option>
+          <option value="index_ko.html">한국어</option>
+          <option value="index_zh-CN.html">简体中文</option>
+          <option value="index_zh-TW.html">繁體中文</option>
+          <option value="index_de.html">Deutsch</option>
+          <option value="index_fr.html">Français</option>
+          <option value="index_es.html">Español</option>
+          <option value="index_pt.html">Português</option>
+          <option value="index_pt_pt.html">Português (Portugal)</option>
+          <option value="index_it.html">Italiano</option>
+          <option value="index_id.html">Bahasa Indonesia</option>
+          <option value="index_ms.html">Bahasa Melayu</option>
+          <option value="index_vi.html">Tiếng Việt</option>
+          <option value="index_fil.html">Filipino</option>
+          <option value="index_th.html">ไทย</option>
+          <option value="index_hi.html">हिन्दी</option>
+          <option value="index_ne.html">नेपाली</option>
+          <option value="index_nl.html">Nederlands</option>
+          <option value="index_sv.html">Svenska</option>
+          <option value="index_da.html">Dansk</option>
+          <option value="index_nb.html">Norsk bokmål</option>
+          <option value="index_fi.html">Suomi</option>
+          <option value="index_pl.html">Polski</option>
+          <option value="index_cs.html">Čeština</option>
+          <option value="index_sk.html">Slovenčina</option>
+          <option value="index_hu.html">Magyar</option>
+          <option value="index_ro.html">Română</option>
+          <option value="index_el.html">Ελληνικά</option>
+          <option value="index_tr.html">Türkçe</option>
+          <option value="index_uk.html">Українська</option>
+          <option value="index_hr.html">Hrvatski</option>
+          <option value="index_bg.html">Български</option>
+          <option value="index_sl.html">Slovenščina</option>
+          <option value="index_lt.html">Lietuvių</option>
+          <option value="index_lv.html">Latviešu</option>
+          <option value="index_et.html">Eesti</option>
+          <option value="index_sr.html">Српски</option>
+          <option value="index_sw.html">Kiswahili</option>
+          <option value="index_bn.html">বাংলা</option>
+          <option value="index_ta.html">தமிழ்</option>
+          <option value="index_te.html">తెలుగు</option>
+          <option value="index_ca.html">Català</option>
+          <option value="index_ar.html">العربية</option>
+          <option value="index_he.html">עברית</option>
+          <option value="index_fa.html">فارسی</option>
+          <option value="index_ur.html">اردو</option>
+          <option value="index_mr.html">मराठी</option>
+          <option value="index_gu.html">ગુજરાતી</option>
+          <option value="index_kn.html">ಕನ್ನಡ</option>
+          <option value="index_ml.html">മലയാളം</option>
+          <option value="index_pa.html">ਪੰਜਾਬੀ</option>
+          <option value="index_si.html">සිංහල</option>
+          <option value="index_km.html">ខ្មែរ</option>
+          <option value="index_my.html">မြန်မာ</option>
+          <option value="index_lo.html">ລາວ</option>
+          <option value="index_mk.html" selected>Македонски</option>
+        </select>
+        <a href="support_mk.html">Помош</a>
+        <a href="privacy_mk.html">Политика за приватност</a>
+        <a href="https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2" target="_blank" rel="noopener noreferrer">Qiita</a>
+        <a href="https://github.com/tyamada/MihirakiPDFViewer_Android" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+
+    <section>
+        <h2>✨ Главни функции</h2>
+        <div class="features">
+            <div class="feature-card">
+                <h3>📖 Мазен приказ на две страници</h3>
+                <p>Гледајте две страници една до друга — идеално за манга и илустрирани книги.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🇯🇵 Природна R2L поддршка</h3>
+                <p>Целосна поддршка за читање од десно кон лево со усогласен лизгач и гестови.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔄 Автоматско препознавање</h3>
+                <p>Автоматски препознава распоред на страници и насока на читање од PDF метаподатоци.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔍 Прецизно пребарување</h3>
+                <p>Брзо и јасно пребарување текст со жолта позадина и црвена рамка.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📱 Снимки од екран</h2>
+        <div class="screenshots">
+            <img src="./screenshots/smartphone_screenshot_view_en.png" alt="Two-Page Spread View" style="width: 100%;">
+            <img src="./screenshots/smartphone_screenshot_search_en.png" alt="Search Highlighting" style="width: 100%; margin-top: 10px;">
+            <div style="display: flex; gap: 10px; width: 100%; margin-top: 10px;">
+                <img src="./screenshots/smartphone_screenshot_password_en.png" alt="Password Protection" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_support_en.png" alt="Support the Developer" style="width: calc(33.3% - 6.7px);">
+                <img src="./screenshots/smartphone_screenshot_settings_en.png" alt="Settings Screen" style="width: calc(33.3% - 6.7px);">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>📚 Пример PDF-ови</h2>
+        <p>Испробајте ја апликацијата со пример PDF-овите подолу:</p>
+        <p>Достапни се вкупно 51 пример PDF во 14 јазици (17 регионални верзии), по 3 епизоди.</p>
+        <p><a href="https://tyamada.github.io/manga-prompt-kit/samples/en/" target="_blank" rel="noopener noreferrer">Отвори страница за преземање пример PDF-ови</a></p>
+    </section>
+
+    <section>
+        <h2>🛡️ Приватноста на прво место</h2>
+        <p>MihirakiPDFViewer е дизајниран со фокус на приватноста.</p>
+        <ul>
+            <li>Целата обработка на PDF се врши локално на вашиот уред.</li>
+            <li>Вашите документи никогаш не се прикачуваат на надворешни сервери.</li>
+            <li>Не се потребни непотребни дозволи.</li>
+        </ul>
+        <p><small id="network-features">PDF датотеките се обработуваат на вашиот уред. Преземање примероци, облак-услуги, проверки за ажурирања и изборни купувања за поддршка користат мрежа.</small></p>
+    </section>
+
+    <section>
+        <h2>💰 Цена</h2>
+        <div class="feature-card" style="border-left: 5px solid #ef4fa7;">
+            <p><strong>Бесплатно и без реклами</strong></p>
+            <p>Апликацијата е целосно бесплатна. Сите главни функции, вклучувајќи читање PDF, приказ на две страници и пребарување, се достапни без ограничувања.</p>
+            <p><small>*Достапни се изборни купувања за поддршка на развивачот. Поддржувачите добиваат комеморативна значка во Поставки.</small></p>
+        </div>
+    </section>
+
+    <div class="cta">
+        <a href="https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android" class="btn" target="_blank" rel="noopener noreferrer">Преземи на Google Play</a>
+        <p style="margin-top: 12px;"><a href="https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.47-sideload-test.1" target="_blank" rel="noopener noreferrer">Пробен Sideload APK (GitHub Releases)</a></p>
+    </div>
+
+    <section class="section" id="sample-order"><p>Пример PDF-овите почнуваат од најновата епизода. Можете да префрлите да почнат од Епизода 1. Редоследот се зачувува и важи и при филтрирање по јазик.</p></section>
+    <section class="section" id="video-guides">
+        <h2>Видео водичи</h2>
+        <p>Видеата се на англиски јазик и се отвораат на YouTube.</p>
+        <ul>
+            <li><a href="https://www.youtube.com/shorts/ethgkyCJqbI">Вовед</a></li>
+            <li><a href="https://www.youtube.com/watch?v=I5tp84abV5o">Целосен брз водич</a></li>
+            <li><a href="https://www.youtube.com/watch?v=KhCn6C-lw7I&amp;list=PLBBAqnUOZR-A">Плејлиста со упатства (5 видеа)</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Takuma Yamada. All rights reserved.</p>
+    </footer>
+</body>
+</html>
