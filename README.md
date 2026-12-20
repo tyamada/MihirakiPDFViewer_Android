@@ -158,6 +158,10 @@ This project was developed with the assistance of AI:
 
 ## 📜 Version History
 
+- **v2.1.54 (Code 97) — published December 19, 2026**
+  - Added Macedonian (`mk` / `mk-MK`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **57 app UI languages**, **58 Google Play store listing languages**, and **171 localized GitHub Pages**).
+  - Expanded Google Play distribution to **177 countries/regions** (all regions except China mainland, which is intentionally excluded) by adding North Macedonia (`mk-MK`) and Rest of the World (`その他の地域`). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
 - **v2.1.53 (Code 96) — published December 19, 2026**
   - Added Lao (`lo` / `lo-LA`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **56 app UI languages**, **57 Google Play store listing languages**, and **168 localized GitHub Pages**).
   - Expanded Google Play distribution to **175 countries/regions** (3 undelivered remaining out of 178) by adding Mongolia (`en-US`), Laos (`lo-LA`), and Russia (`en-US`). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
