@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Regjistra të ruajtur: %d rresht</item>
+    <item quantity="other">Regjistra të ruajtur: %d rreshta</item>
+  </plurals>
+</resources>
