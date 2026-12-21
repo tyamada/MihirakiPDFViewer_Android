@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Saxlanılmış jurnallar: %d sətir</item>
+    <item quantity="other">Saxlanılmış jurnallar: %d sətir</item>
+  </plurals>
+</resources>
