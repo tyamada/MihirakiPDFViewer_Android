@@ -158,6 +158,10 @@ This project was developed with the assistance of AI:
 
 ## 📜 Version History
 
+- **v2.1.57 (Code 100) — published December 22, 2026**
+  - Added Azerbaijani (`az` / `az-AZ`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (reaching the **60 app UI languages** & **180 localized GitHub Pages** milestone, **61 Google Play store listing languages**, and **versionCode 100**).
+  - Maintained Google Play distribution across **177 countries/regions** (China mainland remains excluded; no region or price changes). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
 - **v2.1.56 (Code 99) — published December 21, 2026**
   - Added Kazakh (`kk`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **59 app UI languages**, **60 Google Play store listing languages** milestone, and **177 localized GitHub Pages**).
   - Maintained Google Play distribution across **177 countries/regions** (China mainland remains excluded; no region or price changes). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
