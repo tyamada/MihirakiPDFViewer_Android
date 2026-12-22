@@ -138,7 +138,7 @@ An automated build and test verification pipeline is established using GitHub Ac
 Device compatibility and verification results tested by developers and users are documented in [VERIFICATION_LIST.md](VERIFICATION_LIST.md).
 
 ## 💖 Support the Developer
-Optional Bronze, Silver and Gold tips support development and provide commemorative badges. New sales of the Koyomi badge ended on November 19, 2026; existing badges are retained. Automatic free grants through December 31, 2027 (Japan time) and badge details were introduced in 2.1.9 (52), published on November 20, 2026 at 06:59 JST, and remain available in the current 2.1.58 (101). See [the Koyomi policy and verification record](docs/KOYOMI_FREE_BADGE_2026-11-19.ja.md).
+Optional Bronze, Silver and Gold tips support development and provide commemorative badges. New sales of the Koyomi badge ended on November 19, 2026; existing badges are retained. Automatic free grants through December 31, 2027 (Japan time) and badge details were introduced in 2.1.9 (52), published on November 20, 2026 at 06:59 JST, and remain available in the current 2.1.59 (102). See [the Koyomi policy and verification record](docs/KOYOMI_FREE_BADGE_2026-11-19.ja.md).
 
 ## 🐛 Reporting Issues & Bug Reports
 If you encounter any bugs, crashes, or unexpected behavior, please open an issue on [GitHub Issues](https://github.com/tyamada/MihirakiPDFViewer_Android/issues). 
@@ -157,6 +157,10 @@ This project was developed with the assistance of AI:
 - **Modifications, Feature Implementation & Bug Fixes**: [Gemini 3.0 Flash Preview](https://deepmind.google/technologies/gemini/flash/) (via Android Studio)
 
 ## 📜 Version History
+
+- **v2.1.59 (Code 102) — published December 22, 2026**
+  - Added Georgian (`ka` / `ka-GE`, `ქართული`) app UI, GitHub Pages help/privacy pages, and Google Play store listing + screenshots (now **62 app UI languages**, **62 Google Play store listing languages**, and **186 localized GitHub Pages**).
+  - Maintained Google Play distribution across **177 countries/regions** (China mainland remains excluded; no region or price changes). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
 
 - **v2.1.58 (Code 101) — published December 22, 2026**
   - Added Uzbek (`uz`, `O'zbekcha`) app UI and GitHub Pages help/privacy pages (now **61 app UI languages** and **183 localized GitHub Pages**; Google Play Store listings remain at **61 languages** because Play Console does not offer `uz` as a store listing locale).
