@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">შენახული ჟურნალები: %d ხაზი</item>
+    <item quantity="other">შენახული ჟურნალები: %d ხაზი</item>
+  </plurals>
+</resources>
