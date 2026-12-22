@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Պահված մատյաններ՝ %d տող</item>
+    <item quantity="other">Պահված մատյաններ՝ %d տող</item>
+  </plurals>
+</resources>
