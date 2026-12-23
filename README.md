@@ -1,7 +1,7 @@
 # Mihiraki: Two-Page PDF Reader for Android
 
 [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Get%20it%20on-%2301875f?style=flat&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.github.tyamada.MihirakiPDFViewer_Android)
-[![Sideload Trial APK](https://img.shields.io/badge/GitHub%20Releases-Sideload%20Trial%20APK-blue?style=flat&logo=android&logoColor=white)](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.57-sideload-test.1)
+[![Sideload Trial APK](https://img.shields.io/badge/GitHub%20Releases-Sideload%20Trial%20APK-blue?style=flat&logo=android&logoColor=white)](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/v2.1.64-sideload-test.1)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Qiita Series](https://img.shields.io/badge/Qiita-Series-%2355c500?style=flat&logo=qiita&logoColor=white)](https://qiita.com/tyamada22/stocks/8aeb6d899f7e0257f1d2)
 
