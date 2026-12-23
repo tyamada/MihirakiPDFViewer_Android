@@ -1972,6 +1972,246 @@
       "old": "ContentResolver (SAF)",
       "reason": "Conventional UI confirmation / technical identifier",
       "resource_folder": "values-be"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-ru/strings.xml",
+      "locale": "ru",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-ru"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-ru/strings.xml",
+      "locale": "ru",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-ru"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-ru/strings.xml",
+      "locale": "ru",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-ru"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-af/strings.xml",
+      "locale": "af",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-af"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-af/strings.xml",
+      "locale": "af",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-af"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-af/strings.xml",
+      "locale": "af",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-af"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-am/strings.xml",
+      "locale": "am",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-am"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-am/strings.xml",
+      "locale": "am",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-am"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-am/strings.xml",
+      "locale": "am",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-am"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-eu/strings.xml",
+      "locale": "eu",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-eu"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-eu/strings.xml",
+      "locale": "eu",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-eu"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-eu/strings.xml",
+      "locale": "eu",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-eu"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-gl/strings.xml",
+      "locale": "gl",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-gl"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-gl/strings.xml",
+      "locale": "gl",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-gl"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-gl/strings.xml",
+      "locale": "gl",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-gl"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-is/strings.xml",
+      "locale": "is",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-is"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-is/strings.xml",
+      "locale": "is",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-is"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-is/strings.xml",
+      "locale": "is",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-is"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-zu/strings.xml",
+      "locale": "zu",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-zu"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-zu/strings.xml",
+      "locale": "zu",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-zu"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-zu/strings.xml",
+      "locale": "zu",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-zu"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-rm/strings.xml",
+      "locale": "rm",
+      "key": "pdf_renderer_api_label",
+      "source": "PDF Renderer API",
+      "old": "PDF Renderer API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-rm"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-rm/strings.xml",
+      "locale": "rm",
+      "key": "billing_api_label",
+      "source": "Google Play Billing API",
+      "old": "Google Play Billing API",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-rm"
+    },
+    {
+      "app": "Viewer",
+      "file": "app/src/main/res/values-rm/strings.xml",
+      "locale": "rm",
+      "key": "saf_resolver_label",
+      "source": "ContentResolver (SAF)",
+      "old": "ContentResolver (SAF)",
+      "reason": "Conventional UI confirmation / technical identifier",
+      "resource_folder": "values-rm"
     }
   ],
   "reviewed_technical_loanword_sentences": [

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <plurals name="saved_logs_title">
+    <item quantity="one">Amalogi alondoloziwe: umugqa %d</item>
+    <item quantity="other">Amalogi alondoloziwe: imigqa engu-%d</item>
+  </plurals>
+</resources>
