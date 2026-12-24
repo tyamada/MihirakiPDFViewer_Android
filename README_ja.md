@@ -109,7 +109,7 @@ signing.keyPassword=YOUR_KEY_PASSWORD
 
 [サンプルPDFのダウンロード](SAMPLE_PDF_ja.md)
 
-サンプルPDFの配布先は、制作資料リポジトリの[固定Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1)です。PDFの内容と取得済みファイルの識別情報を維持しています。
+サンプルPDFの案内ページから、最新カタログの話数・言語・地域版を確認できます。各PDFの取得先はカタログに記載された固定リリースURLです。
 
 ## 🧪 テストと診断機能
 ユニットテストおよびインストルメンテーション UI テストを実行できます。テスト用の PDF ファイルは [こちら](https://1drv.ms/f/c/7a27b2713c2c2c38/IgDLhBYHJMKbRrvH92OpdA6jAQ4VUZNjFrJhqSYs9W4-BTo?e=JaNqSa) から入手可能です。

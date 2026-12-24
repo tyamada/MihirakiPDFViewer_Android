@@ -109,7 +109,7 @@ Run `./gradlew bundleRelease` to create `app/build/outputs/bundle/release/app-re
 
 [Download sample PDFs](SAMPLE_PDF.md)
 
-The sample PDFs are hosted in the production-materials repository’s [pinned release](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1). Their content and existing download identities are preserved.
+The sample guide links to the current catalog, with episodes and language editions listed on the download page. Each PDF uses a pinned release URL from the catalog.
 
 ## 🧪 Testing & Diagnostics
 Run unit tests and instrumented UI tests. Test PDF files are available [here](https://1drv.ms/f/c/7a27b2713c2c2c38/IgDLhBYHJMKbRrvH92OpdA6jAQ4VUZNjFrJhqSYs9W4-BTo?e=JaNqSa).
