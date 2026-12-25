@@ -158,6 +158,9 @@ Bronze・Silver・Goldの任意の応援購入で開発を支援でき、記念�
 
 ## 📜 バージョン履歴
 
+- **ストア掲載情報更新 — 2026年12月25日 自動公開完了（アプリ本体 v2.1.64 / コード107 は変更なし）**
+  - Google Play Console の残り全 10 地域バリエーション（`en-AU`, `en-CA`, `en-GB`, `en-IN`, `en-SG`, `en-ZA`, `fr-CA`, `es-US`, `zh-HK`, `ms-MY`）のストア掲載文・スクリーンショットを一括追加し、**Google Play ストア掲載全 84 ロケール（Play Console 対応ロケール 100%）** を完全網羅（アプリ UI 74 言語・公開 222 ページ・配信 177 か国/地域〔中国本土除外〕維持、管理対象の公開オフによる自動公開）。[公開記録](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
 - **v2.1.64（コード107）— 2026年12月23日 自動公開完了**
   - Google Play Console 未対応の残り全 8 言語（ロシア語 `ru`/`ru-RU`・アフリカーンス語 `af`・アムハラ語 `am`・バスク語 `eu`/`eu-ES`・ガリシア語 `gl`/`gl-ES`・アイスランド語 `is`/`is-IS`・ズールー語 `zu`・ロマンシュ語 `rm`）のアプリUI・GitHub Pages・Google Play ストア掲載文およびスクリーンショットを一括追加（計 **74 アプリUI言語到達**・**74 Play ストア掲載言語到達**・**222 公開ページ到達**、Google Play Console 対応の全主要言語＋ウズベク語を網羅）。
   - Google Play 配信対象は **177か国・地域**（中国本土は除外）を維持（管理対象の公開オフによる審査通過後自動公開・現地アカウント実インストール確認は公開条件外）。[公開記録](docs/RELEASE_PREPARATION_PLAN.ja.md)

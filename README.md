@@ -158,6 +158,9 @@ This project was developed with the assistance of AI:
 
 ## 📜 Version History
 
+- **Store Listing Update — published December 25, 2026 (v2.1.64 / Code 107 unchanged)**
+  - Added all remaining 10 Google Play Console regional store listing variants (`en-AU`, `en-CA`, `en-GB`, `en-IN`, `en-SG`, `en-ZA`, `fr-CA`, `es-US`, `zh-HK`, `ms-MY`) with localized screenshots, reaching **84 Google Play store listing locales (100% of Google Play Console locales)** alongside **74 app UI languages**, **222 localized GitHub Pages**, and **177 countries/regions** (China mainland remains excluded). Auto-published with managed publishing off. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
+
 - **v2.1.64 (Code 107) — published December 23, 2026**
   - Added all remaining 8 distinct Google Play Console languages: Russian (`ru` / `ru-RU`), Afrikaans (`af`), Amharic (`am`), Basque (`eu` / `eu-ES`), Galician (`gl` / `gl-ES`), Icelandic (`is` / `is-IS`), Zulu (`zu`), and Romansh (`rm`) — including app UI, GitHub Pages help/privacy pages, and Google Play store listings + screenshots (reaching **74 app UI languages**, **74 Google Play store listings**, and **222 localized GitHub Pages**, covering every distinct language supported by Google Play Console plus Uzbek).
   - Maintained Google Play distribution across **177 countries/regions** (China mainland remains excluded; no region or price changes). Auto-published with managed publishing off; local-account install checks remain skipped. [Release record](docs/RELEASE_PREPARATION_PLAN.ja.md)
