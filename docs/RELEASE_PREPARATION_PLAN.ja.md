@@ -727,6 +727,12 @@ RELEASE_READINESS_2.1.4_44.ja.mdを現在の準備状況の正本とする。実
   - `2.1.64 (107)` 署名済み AAB（SHA-256: `1f6eb5177ce0a5131afc40d1cb76dd0f50e712597b1c64fad894123787b47a23`）を製品版 `completed` へ登録し、8 言語のストア掲載情報（`ru-RU`, `af`, `am`, `eu-ES`, `gl-ES`, `is-IS`, `zu`, `rm`）＋24-bit RGB スクリーンショット 16 枚を単一 edit（`03801547852408199298`）で一括コミット。
   - **2026-12-23 14:33 JST 審査提出（送信 ID `#153`、全 9 件）→ 2026-12-23 14:58 JST 審査通過・自動公開完了**（残件 0 件・警告なし、配信地域 **177 / 178 か国・地域** 維持・中国本土除外、**アプリ UI 74 言語・Play ストア掲載 74 言語・公開 222 ページ到達**）。国指定公開ページで `2.1.64` 反映を確認済み（`RU/ru`: `Mihiraki: 2-стр. PDF-читалка`、`ZA/af`: `Mihiraki: 2-bl. PDF-leser`、`ET/am`: `Mihiraki: ባለ2-ገጽ PDF አንባቢ`、`ES/eu`: `Mihiraki: 2 orr. PDF irakurlea`、`ES/gl`: `Mihiraki: Lector PDF 2 páx.`、`IS/is`: `Mihiraki: 2-síðu PDF lesari`、`ZA/zu`: `Mihiraki: Umfundi we-PDF 2`、`CH/rm`: `2.1.64` 反映確認〔Web ストアは `hl=rm` 非対応のためフォールバック表示〕、`US/en`: `Mihiraki: Two-Page PDF Reader`、`JP/ja`: `見開きPDFビューア - 見開き・右綴じ`）。X 告知投稿完了（`https://x.com/tyamada22/status/2135648826946183613`）。サイドロード試験公開版 `v2.1.64-sideload-test.1`（全 74 言語対応・APK SHA-256: `3f83993b458cf4e9a37704d013262752b00fa203d6154494ae6ebdfb7661b753`）も GitHub Releases へ公開済み。追跡日程：`D+7`（2026-12-30）・`D+28`（2027-01-20）。
 
+## 2026-12-25 Play ストア地域バリエーション全 10 ロケール追加（計 84 Play ストア掲載ロケール・審査提出完了）
+
+- **ストア掲載原稿追加**: 既存の `en-CA` / `fr-CA` に加え、`store_listing/STORE_LISTING.{en-AU,en-GB,en-IN,en-SG,en-ZA,es-US,zh-HK,ms-MY}.md` を作成（文字数上限 `<=30 / <=80 / <=4000` 全通過）。アプリバイナリ（`2.1.64 / 107`）・配信地域（177/178、中国本土除外）は変更なし。
+- **Play Console API 一括提出（`管理対象の公開: オフ`）**: 単一 edit（`03497692826165959272`）で全 10 地域バリエーション（`en-AU`, `en-CA`, `en-GB`, `en-IN`, `en-SG`, `en-ZA`, `fr-CA`, `es-US`, `zh-HK`, `ms-MY`）＋24-bit RGB スクリーンショット計 38 枚を登録・提出。
+- **2026-12-25 09:44 JST 審査提出完了（送信 ID `#154`、全 10 件が `審査中`・`管理対象の公開: オフ`・未送信変更 0 件）**。審査通過しだい自動公開予定（公開完了で Google Play Console 対応の全 84 ロケール網羅）。
+
 ## 47〜49の候補と検証経緯（2026年11月19日、日本時間）
 
 - **2.1.7（47）から49への直接更新試行。** moto g24に入っていたPlay配布版47へ、ローカル署名の49 APKを上書きしようとしたところ、署名の不一致で拒否された。47と端末データを保持し、同一ソースの別アプリIDのRelease/R8版で画面操作を確認した。
